@@ -1,10 +1,10 @@
 {
-  "sourceSha": "6d186048e3a32a50d4ccaa3d41a9b5b8c7ca0389",
+  "sourceSha": "e3a584f98ec2b409fb6b04794cb200e131997f6e",
   "contentMode": "live",
   "siteEnv": "preview",
   "basePath": "",
   "siteUrl": "https://haiweiyu.com",
-  "artifactSha256": "dfa9d66afa1f1e67bf2a217d49f4460428a3ea739188e10be4aedf1afadfdee5",
+  "artifactSha256": "96d65a151c1f8e3daea9836624ce54e6ff906f8c144d495a46c6bd158550b24b",
   "files": [
     {
       "path": ".nojekyll",
@@ -14,12 +14,12 @@
     {
       "path": "404.html",
       "bytes": 4653,
-      "sha256": "7b326b2a1986764615f95aa1fa2ed2fe5947cc3efc196db33aa6e8d6b8238cdb"
+      "sha256": "50d76e6665c3da631d575f8854e3c07f57fddc446118b558c58c143e5077dea8"
     },
     {
       "path": "404/index.html",
       "bytes": 4653,
-      "sha256": "7b326b2a1986764615f95aa1fa2ed2fe5947cc3efc196db33aa6e8d6b8238cdb"
+      "sha256": "50d76e6665c3da631d575f8854e3c07f57fddc446118b558c58c143e5077dea8"
     },
     {
       "path": "CNAME",
@@ -28,23 +28,33 @@
     },
     {
       "path": "__next.!KGVudHJ5KQ.__PAGE__.txt",
-      "bytes": 57545,
-      "sha256": "56de81ad32162642ff72a374c2eca3303e326af77b9333165ee35b9533f1cd53"
+      "bytes": 61409,
+      "sha256": "ae2a0d73f398194696378b3327d6e393d2aa253a5d510bebd945b86163a3761a"
     },
     {
       "path": "__next.!KGVudHJ5KQ.txt",
-      "bytes": 15422,
-      "sha256": "b04656b30cdfc40f47616335d1f23bcfeda61327fb670c7c5bc0662ce3f365d3"
+      "bytes": 15517,
+      "sha256": "153278e90acd37e54bf0c8f72a5261cdf8f377f8e14666af749e95c98c1a7750"
     },
     {
       "path": "__next._full.txt",
-      "bytes": 64701,
-      "sha256": "67e5f4b3bcf57cec735ba42d18bfb7e3d9a1703174f25073916a405c840bff8e"
+      "bytes": 68565,
+      "sha256": "cb7254e6dd9e26bb91dbbc291c8e09847a4db83c41fb5238b32185c98bca7af8"
     },
     {
       "path": "__next._tree.txt",
       "bytes": 365,
-      "sha256": "c9520533d76e199cf8027229439a213f51e31ec1ae4da10bac68eeccafc9989d"
+      "sha256": "123b9396279fe8de95e04dab57525b91bd8de58ccbec232b99877cab7f1443f9"
+    },
+    {
+      "path": "_next/static/R4zes8xefavkegq8Quu77/_buildManifest.js",
+      "bytes": 554,
+      "sha256": "19b2d0c61ea31af93ae18c0570fc254288d45d295fedbe6127d234f392171e78"
+    },
+    {
+      "path": "_next/static/R4zes8xefavkegq8Quu77/_ssgManifest.js",
+      "bytes": 117,
+      "sha256": "983c5fa34ac67bd8e98a5f243dfdd21c41cf6a0b2586613a8b01e4285f76545a"
     },
     {
       "path": "_next/static/chunks/140-4024bd1f7ec220d6.js",
@@ -122,9 +132,9 @@
       "sha256": "6cdebb11a1111d7358f0812c29eaa6d1178bc9cad8940e2b3a40e4f529527e25"
     },
     {
-      "path": "_next/static/chunks/app/[locale]/error-781d4fbc2fe3046e.js",
-      "bytes": 17837,
-      "sha256": "a3c797998e9b693d4d43e87c4837daeb80002109693eadca1a0301142e83bcef"
+      "path": "_next/static/chunks/app/[locale]/error-2ba2a98d07ac1ca4.js",
+      "bytes": 18027,
+      "sha256": "da2cd263cbec0b2fcb260587aa40892a944048ef3596881bc1ea6785f192628b"
     },
     {
       "path": "_next/static/chunks/app/[locale]/layout-32867b7f0a76a9b8.js",
@@ -132,9 +142,9 @@
       "sha256": "622d134f763361dfcc0e9eca7f7b9516e0ac64b84b3a9c4e2eafd51fbe0cc78b"
     },
     {
-      "path": "_next/static/chunks/app/[locale]/not-found-c34357ea9d896a5b.js",
-      "bytes": 18413,
-      "sha256": "28105a5bf31b4e880927fb92385661808f250952adcbe209cf8fbf39ea22c13c"
+      "path": "_next/static/chunks/app/[locale]/not-found-ccbf215b2157bb23.js",
+      "bytes": 18603,
+      "sha256": "77e0c984ad61cb619203ff96af8ab8058fc6ae4da3f0b8b21d8e2b1f9459df5e"
     },
     {
       "path": "_next/static/chunks/app/_global-error/page-3e9456212bd6c0d1.js",
@@ -252,39 +262,29 @@
       "sha256": "48e812d64e07bc3978c11ae33ef523b00729aad60fdb0af58580e541d8395936"
     },
     {
-      "path": "_next/static/sj64WdWHP486fELGswMdc/_buildManifest.js",
-      "bytes": 554,
-      "sha256": "19b2d0c61ea31af93ae18c0570fc254288d45d295fedbe6127d234f392171e78"
-    },
-    {
-      "path": "_next/static/sj64WdWHP486fELGswMdc/_ssgManifest.js",
-      "bytes": 117,
-      "sha256": "983c5fa34ac67bd8e98a5f243dfdd21c41cf6a0b2586613a8b01e4285f76545a"
-    },
-    {
       "path": "_not-found/__next._full.txt",
       "bytes": 2793,
-      "sha256": "2d4e20e454cddaf85b9b25060462510f1d7b2c45037c2b697bee5eef975c19f2"
+      "sha256": "6792fab71ab957555b1b2d6467ba9470445853b0e6ed83b96c5a1ec8c4504a0d"
     },
     {
       "path": "_not-found/__next._not-found.__PAGE__.txt",
       "bytes": 2444,
-      "sha256": "9ad78f2452b8644573324736fa6f4ff2a577d392964a5712e6b17b9dae9cea47"
+      "sha256": "38982a47310f2dc7e730477fb499444f6d64d03f8284cbe90cb2eaffa0975ba2"
     },
     {
       "path": "_not-found/__next._tree.txt",
       "bytes": 218,
-      "sha256": "849dad985068e7ab0a0222c34e418b929021058c7778ad2b8d11a0729741ef9f"
+      "sha256": "b7d8969b1beb44f83aeba260af0562935530cf57a014317518039b751166c102"
     },
     {
       "path": "_not-found/index.html",
       "bytes": 4653,
-      "sha256": "7b326b2a1986764615f95aa1fa2ed2fe5947cc3efc196db33aa6e8d6b8238cdb"
+      "sha256": "50d76e6665c3da631d575f8854e3c07f57fddc446118b558c58c143e5077dea8"
     },
     {
       "path": "_not-found/index.txt",
       "bytes": 2793,
-      "sha256": "2d4e20e454cddaf85b9b25060462510f1d7b2c45037c2b697bee5eef975c19f2"
+      "sha256": "6792fab71ab957555b1b2d6467ba9470445853b0e6ed83b96c5a1ec8c4504a0d"
     },
     {
       "path": "assets/KaTeX-LICENSE.txt",
@@ -898,1233 +898,1293 @@
     },
     {
       "path": "en/__next.$d$locale.$oc$segments.__PAGE__.txt",
-      "bytes": 58228,
-      "sha256": "4a642d321b91043359cc86609d096640d839f3e36cad143bc0b1da43e634f953"
+      "bytes": 62092,
+      "sha256": "d4d30bbb62978ae2d68e773f2fd468cf6cdeabdb873d9501f574d739738710e2"
     },
     {
       "path": "en/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/__next._full.txt",
-      "bytes": 64792,
-      "sha256": "529a99a9ab89b68cb35166283c44c8468cafaee38877a535fffe60f3d5e371d3"
+      "bytes": 68656,
+      "sha256": "4cadf46eb8c37baccbaf15a27851976084ccf8fbfe15cef76946f6b348641d7c"
     },
     {
       "path": "en/__next._tree.txt",
       "bytes": 596,
-      "sha256": "440a6174441b58253eff246630f5649ea19fe1da3938af0d2987ee53fec9e5e5"
+      "sha256": "e99219d5a05f9b97c206936ae8bdfb5a646efc5f39f231672b098c0c89448c59"
     },
     {
       "path": "en/about/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 25366,
-      "sha256": "78b26c92f529c6cf11c08685aea9ce3419dad7337c0b5da94dc6270abd93747d"
+      "sha256": "9c3644a989a15760e6c5f85f0378faecc50f020108a0484a23560e0a4fe103a1"
     },
     {
       "path": "en/about/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/about/__next._full.txt",
-      "bytes": 40432,
-      "sha256": "ed8dc22d5316314626105e4b56f0192d8c51f1da949bd17eee098350c410f3e4"
+      "bytes": 40527,
+      "sha256": "e2cebd540a1486dbccabeacac966615839165cd4f883da69ea54fd0e0fe6e534"
     },
     {
       "path": "en/about/__next._tree.txt",
       "bytes": 601,
-      "sha256": "e3fffe9177105fd63f830bcaea867f826383c89fa4dea6e363d9e4a55ab8bd35"
+      "sha256": "1cb6f6efd6ac14d80c623c75ce4235043877b2cd6cee1c7d024b323aa5b18b2d"
     },
     {
       "path": "en/about/index.html",
-      "bytes": 67206,
-      "sha256": "c303f1f1dddd24d46cbab4cb138b96a819b72f317cea0468346456be21b12105"
+      "bytes": 67309,
+      "sha256": "791a945262607e6146cbb0e0b031d86ffad113e5a8c1065d3b087b9bd11eefbe"
     },
     {
       "path": "en/about/index.txt",
-      "bytes": 40432,
-      "sha256": "ed8dc22d5316314626105e4b56f0192d8c51f1da949bd17eee098350c410f3e4"
+      "bytes": 40527,
+      "sha256": "e2cebd540a1486dbccabeacac966615839165cd4f883da69ea54fd0e0fe6e534"
     },
     {
       "path": "en/contact/__next.$d$locale.$oc$segments.__PAGE__.txt",
-      "bytes": 14084,
-      "sha256": "f44e806ac452f51828fd6a5edeab430e1649159d4a2766b2931abd38bfb83327"
+      "bytes": 14179,
+      "sha256": "e016b60f1c45e1a0aa0efd124518e0917bf415e792c4b7fef1386cda07f6d07c"
     },
     {
       "path": "en/contact/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/contact/__next._full.txt",
-      "bytes": 20699,
-      "sha256": "d254fad7f44352d9d6d8beb0ae003d59f5100c551deaa779a5da2a299acd02ae"
+      "bytes": 20874,
+      "sha256": "cb63355007f9fb84f02eb0e24abce22ea5bd68e53c920f898b299d797227e1f6"
     },
     {
       "path": "en/contact/__next._tree.txt",
       "bytes": 603,
-      "sha256": "559a14ea812ecdc84511366ea9461c1c32c25b61abec3b299ba44dcfa02ce8ab"
+      "sha256": "ff04f471ffc4c750467913a28a87f73ef25be99ebd9143575052b5aeaadd7ffb"
     },
     {
       "path": "en/contact/index.html",
-      "bytes": 31465,
-      "sha256": "0865e01301bf16fced951e5044e32086b2d553f1fd9391add761af86c47a6979"
+      "bytes": 31645,
+      "sha256": "80e92a17a98b008d8a563bf551a2fa33ab5ec4385b88ae85972e3f1f81970ab3"
     },
     {
       "path": "en/contact/index.txt",
-      "bytes": 20699,
-      "sha256": "d254fad7f44352d9d6d8beb0ae003d59f5100c551deaa779a5da2a299acd02ae"
+      "bytes": 20874,
+      "sha256": "cb63355007f9fb84f02eb0e24abce22ea5bd68e53c920f898b299d797227e1f6"
     },
     {
       "path": "en/credits/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 31144,
-      "sha256": "4fd393eaba7771004b574b10a70e9a67f13afda9639c1fb2713988df00a64552"
+      "sha256": "e41a033066db38e2cdaccf02ab7f0964e278e79d3624c4f500748eecd3f192c2"
     },
     {
       "path": "en/credits/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/credits/__next._full.txt",
-      "bytes": 46538,
-      "sha256": "d3e68a3cd41570cb1c0c71c6df60ae026e37424076985c9e8f043b8dde86a444"
+      "bytes": 46633,
+      "sha256": "3e378b27100692f29b99672676a8fa3b7bf7f2c279f19ac81c1ceb8947c9a10e"
     },
     {
       "path": "en/credits/__next._tree.txt",
       "bytes": 603,
-      "sha256": "b798d10d03d00fb6af2e56378e3e70a46d0d6ee554722309e8e6b76f51551455"
+      "sha256": "acb2de6ced0c60b6d3f9c5f10292bdccb811f9e8ae62b3e6dae6f981f76e498c"
     },
     {
       "path": "en/credits/index.html",
-      "bytes": 80164,
-      "sha256": "8bafc3f32488e4e17174fce8e2729739b280424fb972dd0f3c9eb656e8d8106a"
+      "bytes": 80267,
+      "sha256": "c6e87dfaaf6a0024e782b0fa928219c90d6eb301c37739b03eab4b7691bd131c"
     },
     {
       "path": "en/credits/index.txt",
-      "bytes": 46538,
-      "sha256": "d3e68a3cd41570cb1c0c71c6df60ae026e37424076985c9e8f043b8dde86a444"
+      "bytes": 46633,
+      "sha256": "3e378b27100692f29b99672676a8fa3b7bf7f2c279f19ac81c1ceb8947c9a10e"
     },
     {
       "path": "en/cv/__next.$d$locale.$oc$segments.__PAGE__.txt",
-      "bytes": 39638,
-      "sha256": "2e2d7ff2d3f4e1eee024089064bb231176e181363a422aad10281324adf9f835"
+      "bytes": 42804,
+      "sha256": "005e7401cf85d01b2b78ea3ac5f2dc0d6e535c824ecaf9d3d005fd86ad51dcc2"
     },
     {
       "path": "en/cv/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/cv/__next._full.txt",
-      "bytes": 54709,
-      "sha256": "d94713fdbf36fc43d75ef5ec9ac88af87df6161eed27a24c4ac09106734891fc"
+      "bytes": 57970,
+      "sha256": "21a89993aab0700aeb9398063a8323085cf3739b12cd8ac31943cd00d8fdc10b"
     },
     {
       "path": "en/cv/__next._tree.txt",
       "bytes": 598,
-      "sha256": "3c5a0b0bdd15e7be0070f134321d4ab4a9fa56bdc963bd0dd059e8841563d1b6"
+      "sha256": "c3d14fcae466d513fb6c8dd39faaade1ad23ab849ecadc51421ef5071fcc5a71"
     },
     {
       "path": "en/cv/index.html",
-      "bytes": 93184,
-      "sha256": "51d0c25b37d8ac8a0b83783134fc652ef082a77d48dbdded8314fcd4e4ea9600"
+      "bytes": 99141,
+      "sha256": "b153431e4b916dcc27cb60db4b80a229197d776052714ce9a100bd43bbdf73ff"
     },
     {
       "path": "en/cv/index.txt",
-      "bytes": 54709,
-      "sha256": "d94713fdbf36fc43d75ef5ec9ac88af87df6161eed27a24c4ac09106734891fc"
+      "bytes": 57970,
+      "sha256": "21a89993aab0700aeb9398063a8323085cf3739b12cd8ac31943cd00d8fdc10b"
     },
     {
       "path": "en/explore/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 56638,
-      "sha256": "4afae117d5bdd2db2cf26a644f61992f0b36576288cd710008861c0efe3f74c2"
+      "sha256": "7ec87bacd356e9117d5c6b1622bebea7b8d061b94d730e823781aac55816a0c8"
     },
     {
       "path": "en/explore/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/explore/__next._full.txt",
-      "bytes": 71604,
-      "sha256": "bb0525d2e01898e07b494298395f7e61c1fd8d059ebf5554d39dba7a0dd105ed"
+      "bytes": 71699,
+      "sha256": "f3f6b79862fc022254c57e0d5aff205f27d25a99278d6aa5d152859f46f1caab"
     },
     {
       "path": "en/explore/__next._tree.txt",
       "bytes": 603,
-      "sha256": "a499981395767463e9a43b0f764f4bdaef126f31c294b34ca9f702be92486693"
+      "sha256": "264fe8f46e3fb2e36a6d24cc45a6043fde587c8faa7e8ae757ba7b76f0d768f1"
     },
     {
       "path": "en/explore/aws-duke-serverless-data-lake-day/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 8295,
-      "sha256": "ec4a85aeb933c75865546209063e38f3f14242b20aecc013791531fa2a70d2e1"
+      "sha256": "5e0e1f36397f6b106cfc651e3b4aebb5705556777baa96b37da67921541d0502"
     },
     {
       "path": "en/explore/aws-duke-serverless-data-lake-day/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/explore/aws-duke-serverless-data-lake-day/__next._full.txt",
-      "bytes": 23418,
-      "sha256": "cf1a27018211ac3c2d2810cb73a3224f913d039956238ac6209faa8308bf24e7"
+      "bytes": 23513,
+      "sha256": "d96606ac8bdbef5aa38ce207d0dd6bf4023840f77dd5643628f830aaef6c0997"
     },
     {
       "path": "en/explore/aws-duke-serverless-data-lake-day/__next._tree.txt",
       "bytes": 637,
-      "sha256": "556758f07842eba051c5f6b5b0eb03e143bae62595137af5aee571b064281b3b"
+      "sha256": "969b701bc47b429666f79d9f35d478568e018192b418f8d8fa915df27a354958"
     },
     {
       "path": "en/explore/aws-duke-serverless-data-lake-day/index.html",
-      "bytes": 36938,
-      "sha256": "5fd614511ff50db79bd5e69afa4a2367a2dc7caa9e01046b6c5f4ab44f0c9665"
+      "bytes": 37084,
+      "sha256": "a784ef3ed9ef63cec1a32973d060d9eb9988cc642714e5603a561e68c8898ac0"
     },
     {
       "path": "en/explore/aws-duke-serverless-data-lake-day/index.txt",
-      "bytes": 23418,
-      "sha256": "cf1a27018211ac3c2d2810cb73a3224f913d039956238ac6209faa8308bf24e7"
+      "bytes": 23513,
+      "sha256": "d96606ac8bdbef5aa38ce207d0dd6bf4023840f77dd5643628f830aaef6c0997"
     },
     {
       "path": "en/explore/google-durham-visit/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 8208,
-      "sha256": "84c26e0cc5e8210dc8d28dc89b0286d4ae906e5b7dfe8e4ff73653d07c96a717"
+      "sha256": "89266bae9fcd045c7952a129e000dadaa54c8ff1117e36b3024e4f3ddf948ce6"
     },
     {
       "path": "en/explore/google-durham-visit/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/explore/google-durham-visit/__next._full.txt",
-      "bytes": 23316,
-      "sha256": "4bf06889e0cea7086d41c734029ee0f77a336b93c248912ed8b598a92a7d4752"
+      "bytes": 23411,
+      "sha256": "6aa0d24083855b77d0d117eb8d44921ab9ba602ceb3a9bccfe39640a222b1384"
     },
     {
       "path": "en/explore/google-durham-visit/__next._tree.txt",
       "bytes": 623,
-      "sha256": "e1cc0bb03fb97d739128b36071664fe849f1ed369ead9162120936f30b0fabb6"
+      "sha256": "8b5ed6b1ef128e201d01c1a4876ceb6d761cd2e4c914d6d3d09c590b550eee7d"
     },
     {
       "path": "en/explore/google-durham-visit/index.html",
-      "bytes": 36396,
-      "sha256": "668a92fbca6333a7a1cb17c8a5b10ec1f0174f17b07376a577d1f5203fbef54d"
+      "bytes": 36499,
+      "sha256": "c8f5d19bee665ee43961a7b323ab98287fe7363f7c9d4376d4eb902e79e9dddc"
     },
     {
       "path": "en/explore/google-durham-visit/index.txt",
-      "bytes": 23316,
-      "sha256": "4bf06889e0cea7086d41c734029ee0f77a336b93c248912ed8b598a92a7d4752"
+      "bytes": 23411,
+      "sha256": "6aa0d24083855b77d0d117eb8d44921ab9ba602ceb3a9bccfe39640a222b1384"
     },
     {
       "path": "en/explore/index.html",
-      "bytes": 118803,
-      "sha256": "e27f292cdf279838bea769538214fd6f817c30d8997398242a7006e0079a5ed3"
+      "bytes": 118863,
+      "sha256": "0ae78752d1b767041e075a8a9ed1f0d08a8c63195dec2fd48a5fe04d4745a8ae"
     },
     {
       "path": "en/explore/index.txt",
-      "bytes": 71604,
-      "sha256": "bb0525d2e01898e07b494298395f7e61c1fd8d059ebf5554d39dba7a0dd105ed"
+      "bytes": 71699,
+      "sha256": "f3f6b79862fc022254c57e0d5aff205f27d25a99278d6aa5d152859f46f1caab"
     },
     {
       "path": "en/explore/nesime-tatbul-text-to-sql-talk/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 8930,
-      "sha256": "40bdb969aef26c7bd0d753e47b2ec68397dd15618a478bb483ff6761e1bfdcfe"
+      "sha256": "9a16b043fe4b0ddf3e667e5196f52962c454196d03ad7959de2c13fe484678fa"
     },
     {
       "path": "en/explore/nesime-tatbul-text-to-sql-talk/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/explore/nesime-tatbul-text-to-sql-talk/__next._full.txt",
-      "bytes": 24039,
-      "sha256": "1893cb5cb0eb770df756af7ec83b31b2f4de6b60477274273a33236db6908ba8"
+      "bytes": 24134,
+      "sha256": "e76ca85caaa67d2fba85fa95899f0d61e30eb2ab4f52ec553d2ed08afcc97b65"
     },
     {
       "path": "en/explore/nesime-tatbul-text-to-sql-talk/__next._tree.txt",
       "bytes": 634,
-      "sha256": "63d24a36fba53fb09cf081de7e619243aeea965460e2c73dcb1037e5aadc80d9"
+      "sha256": "d44809ca4e1d4fa3ad73f246ada01f6f6159f0d140f923fe5c726057f457b15a"
     },
     {
       "path": "en/explore/nesime-tatbul-text-to-sql-talk/index.html",
-      "bytes": 37828,
-      "sha256": "783b13734d8b6785d37d51b9938ddf7274dd975cddd4c9e326dad9568fff1289"
+      "bytes": 37931,
+      "sha256": "741dd5dbdcc1261e36087a3010dd3cffdf4e3d5bcef9ab30df1c650cc0e26d93"
     },
     {
       "path": "en/explore/nesime-tatbul-text-to-sql-talk/index.txt",
-      "bytes": 24039,
-      "sha256": "1893cb5cb0eb770df756af7ec83b31b2f4de6b60477274273a33236db6908ba8"
+      "bytes": 24134,
+      "sha256": "e76ca85caaa67d2fba85fa95899f0d61e30eb2ab4f52ec553d2ed08afcc97b65"
     },
     {
       "path": "en/explore/starship-engineering-inspiration/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 7318,
-      "sha256": "b54b6c38b9ecda72ebe7cade06eaf199bec1247863ee9bae7af7b1dda29c40e6"
+      "sha256": "aa740a5dbafdf595bebd7bf39b31fa798ae4f0ef38dd24af4b3171905e13899f"
     },
     {
       "path": "en/explore/starship-engineering-inspiration/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/explore/starship-engineering-inspiration/__next._full.txt",
-      "bytes": 22469,
-      "sha256": "2f09af4d410677862c1277a409b2d5cd32b4bd57074764229b503fed81d35146"
+      "bytes": 22564,
+      "sha256": "01e0e803f38c0274103b92a91f56d6ae1bc14bcfabb2bb3fef5ccfae6a72f678"
     },
     {
       "path": "en/explore/starship-engineering-inspiration/__next._tree.txt",
       "bytes": 636,
-      "sha256": "b46f8534c8d8316a6bd7940fab7489d34779b77246920cbdff60e476dc0f8682"
+      "sha256": "0f3716fc3fe4d05e2494f9f44c6927bcb7f90c457049783797e836e6b7812ea2"
     },
     {
       "path": "en/explore/starship-engineering-inspiration/index.html",
-      "bytes": 34731,
-      "sha256": "c78642bc0c519b90de50222ed01c1477375dd79e9f9b3d0b663c857608857f01"
+      "bytes": 34834,
+      "sha256": "189008627d09d0ac2cca4513b5bc657213a70b99a219670c688a5320137c40b3"
     },
     {
       "path": "en/explore/starship-engineering-inspiration/index.txt",
-      "bytes": 22469,
-      "sha256": "2f09af4d410677862c1277a409b2d5cd32b4bd57074764229b503fed81d35146"
+      "bytes": 22564,
+      "sha256": "01e0e803f38c0274103b92a91f56d6ae1bc14bcfabb2bb3fef5ccfae6a72f678"
     },
     {
       "path": "en/explore/triangle-ai-hackathon-2026/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 7658,
-      "sha256": "b50addf0b916b325281cc079af20c8f9a03edab0d96d3e0f8725676915a9ba55"
+      "sha256": "41722fee639c3c0c0a0dd23d0ed7d481b7b1f134de3f06e61f72a0e82d525218"
     },
     {
       "path": "en/explore/triangle-ai-hackathon-2026/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/explore/triangle-ai-hackathon-2026/__next._full.txt",
-      "bytes": 22803,
-      "sha256": "6d5b0f19ba9c315c9449c84b8a0c2c25fb30ba3b13d1a20306177a8be27ca0ed"
+      "bytes": 22898,
+      "sha256": "ca5ef68b159cd89250d447cfa057f6a11877ce96c932c4a529d2f27374339851"
     },
     {
       "path": "en/explore/triangle-ai-hackathon-2026/__next._tree.txt",
       "bytes": 630,
-      "sha256": "a272255a218fa0c0b9a142d9c461906c5f7cde093e4f356186b85f337beb2e70"
+      "sha256": "8b6bf45d26175a411f045dcaddef1878397fd4e4e1c58f3ce608863402200745"
     },
     {
       "path": "en/explore/triangle-ai-hackathon-2026/index.html",
-      "bytes": 35856,
-      "sha256": "8d73a8b9b17a3079d4b420bc5528803f633f550556148d53e315173686b803d1"
+      "bytes": 35916,
+      "sha256": "41a9e675d1a7ea7591a13bc65a5a945b8be54c6fd2bf8e32cc0d109f3c20bf19"
     },
     {
       "path": "en/explore/triangle-ai-hackathon-2026/index.txt",
-      "bytes": 22803,
-      "sha256": "6d5b0f19ba9c315c9449c84b8a0c2c25fb30ba3b13d1a20306177a8be27ca0ed"
+      "bytes": 22898,
+      "sha256": "ca5ef68b159cd89250d447cfa057f6a11877ce96c932c4a529d2f27374339851"
     },
     {
       "path": "en/index.html",
-      "bytes": 114786,
-      "sha256": "304a3d02b852b1cca853ce95ff9a2f85997204a70d1342a502c2435065827a21"
+      "bytes": 121812,
+      "sha256": "a35c9fe7eb04c85b89cdc243ad31190bb9ba648617e46808c4fa52495f5846a9"
     },
     {
       "path": "en/index.txt",
-      "bytes": 64792,
-      "sha256": "529a99a9ab89b68cb35166283c44c8468cafaee38877a535fffe60f3d5e371d3"
+      "bytes": 68656,
+      "sha256": "4cadf46eb8c37baccbaf15a27851976084ccf8fbfe15cef76946f6b348641d7c"
     },
     {
       "path": "en/learning/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 20789,
-      "sha256": "ad2d9d37c662142866256dcd3022c269e33a90d3828ac1e115f032ec733df265"
+      "sha256": "577570e326b63f375f92a5362edb37be8eb0a0ec56e5949a3d0f4bfd23550a4b"
     },
     {
       "path": "en/learning/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/learning/__next._full.txt",
-      "bytes": 35876,
-      "sha256": "cdbc79179b0bc1ad7a836f88a2c2b1834d57c5878816851f0ace1c51315a0e0a"
+      "bytes": 35971,
+      "sha256": "48aa1b0416d57935f8e803ffe05d0f5fe661e5925858b45b482927380eaabff8"
     },
     {
       "path": "en/learning/__next._tree.txt",
       "bytes": 604,
-      "sha256": "c7eaadf2c12f10655bb88332f5d59b917b59dbdae6bd293fc8ca59a569cfa631"
+      "sha256": "ca4a0ecbdb380a86a7d1990a7a182a7569687b2208a5214e834c02584d3605d4"
     },
     {
       "path": "en/learning/duke-advanced-web-development/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6290,
-      "sha256": "d95152b086463d44e105b0e341f62ce20826daf258d593f4d9f2890953166f96"
+      "sha256": "05bb39db6d42f847582ecc1f5d30231f9329b4bfbb268aeb07973519a027d4a5"
     },
     {
       "path": "en/learning/duke-advanced-web-development/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/learning/duke-advanced-web-development/__next._full.txt",
-      "bytes": 21434,
-      "sha256": "06704ed6a80788dc443415e44b2a9ded2217095d340f9f5a3ca9e32aacf10d37"
+      "bytes": 21529,
+      "sha256": "169c5d9efbad4c5cebaba906189998e23621997032affaeb91587b0594070345"
     },
     {
       "path": "en/learning/duke-advanced-web-development/__next._tree.txt",
       "bytes": 634,
-      "sha256": "9d2c799239609ee3b934a56b07b04d9529095eaa65988e6fc10181f91e11ae69"
+      "sha256": "2b8562ea13ff5b44db5c89f4a3e35fecb786ca9ed084388863d940f30edc444f"
     },
     {
       "path": "en/learning/duke-advanced-web-development/index.html",
-      "bytes": 32914,
-      "sha256": "65862dc4650ec8f9a1aced16b8a00b1b92fd3bf4f86ee558c864b11fcc5b66d8"
+      "bytes": 32974,
+      "sha256": "28224f4981a98ee951efaadd2b645620bece327f7035b49660947fc9521c02ce"
     },
     {
       "path": "en/learning/duke-advanced-web-development/index.txt",
-      "bytes": 21434,
-      "sha256": "06704ed6a80788dc443415e44b2a9ded2217095d340f9f5a3ca9e32aacf10d37"
+      "bytes": 21529,
+      "sha256": "169c5d9efbad4c5cebaba906189998e23621997032affaeb91587b0594070345"
     },
     {
       "path": "en/learning/duke-ai-product-management/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6348,
-      "sha256": "700b72403d3fa1a4197eacaa6b0247d465c73b6681ce7296fe1006d7cc901eb2"
+      "sha256": "4235c20d61475c9d7c76cca8411e8982ad02ac39894cdc06e6f04ff43c648850"
     },
     {
       "path": "en/learning/duke-ai-product-management/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/learning/duke-ai-product-management/__next._full.txt",
-      "bytes": 21489,
-      "sha256": "db5b10d920afabfffd9f27b061a0866e64e1d81d380d85d8dfe43fd521581a12"
+      "bytes": 21584,
+      "sha256": "ff910afb9887311e5ffa94ce7ca5e59b2a58984cde8dd00ae075f6ec582ac545"
     },
     {
       "path": "en/learning/duke-ai-product-management/__next._tree.txt",
       "bytes": 631,
-      "sha256": "458e46708c94471b4a9457ce5370bd1a029646f61bb454c2ff3f7c27dda03b30"
+      "sha256": "bb9f4c41ac9b23e44daf479c09b9efd8640e2c22d3d6982c0b3f0a7bdaebed4a"
     },
     {
       "path": "en/learning/duke-ai-product-management/index.html",
-      "bytes": 32984,
-      "sha256": "2714b72b6b23ff483d31eaccf8f49f9aff13dfa40bfac566393ef31bebcae768"
+      "bytes": 33130,
+      "sha256": "46c38c8a66a73b395bf7e9af52dddecfac0acc07592219472db036e7b32ea351"
     },
     {
       "path": "en/learning/duke-ai-product-management/index.txt",
-      "bytes": 21489,
-      "sha256": "db5b10d920afabfffd9f27b061a0866e64e1d81d380d85d8dfe43fd521581a12"
+      "bytes": 21584,
+      "sha256": "ff910afb9887311e5ffa94ce7ca5e59b2a58984cde8dd00ae075f6ec582ac545"
     },
     {
       "path": "en/learning/duke-ids-706/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6289,
-      "sha256": "fe7b21c9bb0bfb4757ba9d60aa944d72020576ff0db49c3f43f14797ddc71e13"
+      "sha256": "42c1628e004319e415fda7b48d249f3f290b9db2b0ed57708b643184b1a9b2bc"
     },
     {
       "path": "en/learning/duke-ids-706/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/learning/duke-ids-706/__next._full.txt",
-      "bytes": 21416,
-      "sha256": "9ef926ed909fd33e8a5fdc715e1651aa98e4e91ee27e9af8e00cd28ec2632a7b"
+      "bytes": 21511,
+      "sha256": "fb468513e1a5c2c8c273206aecfff428bd352753ed570cbd7eea5ddec0754ced"
     },
     {
       "path": "en/learning/duke-ids-706/__next._tree.txt",
       "bytes": 617,
-      "sha256": "3b3908a2275305408ecf7da326561cf9c6f84a132b67fadbc73fda62038306f5"
+      "sha256": "f309c52aeb7411fd0462262690b8315bbb2dcc008232d3b274b050a071f42ed0"
     },
     {
       "path": "en/learning/duke-ids-706/index.html",
-      "bytes": 32852,
-      "sha256": "9c3defe4767e86ccd93d9189fa91345ec171d37c5d895614c70fa49017b64b03"
+      "bytes": 32955,
+      "sha256": "1f6f30f21a341b827e4eeae6a295b417b2547aef3d93ecdb35ca236b0d32fc08"
     },
     {
       "path": "en/learning/duke-ids-706/index.txt",
-      "bytes": 21416,
-      "sha256": "9ef926ed909fd33e8a5fdc715e1651aa98e4e91ee27e9af8e00cd28ec2632a7b"
+      "bytes": 21511,
+      "sha256": "fb468513e1a5c2c8c273206aecfff428bd352753ed570cbd7eea5ddec0754ced"
     },
     {
       "path": "en/learning/duke-systems-with-danyang-zhuo/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6687,
-      "sha256": "e4e6b892dc866478d50041c0ccba2d0921e9a65b1b3a9041c555b54578ba0a85"
+      "sha256": "a11e7ff21b1d54bd9d44ea6837b08462978e2cc82e44591f067721f4a85ed454"
     },
     {
       "path": "en/learning/duke-systems-with-danyang-zhuo/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/learning/duke-systems-with-danyang-zhuo/__next._full.txt",
-      "bytes": 21832,
-      "sha256": "445f901b2535c17d54baae737130f8769a44fb3dadbb7fbe16276d081c0f09f8"
+      "bytes": 21927,
+      "sha256": "79b7189b5e7963b22dea966b3aa12040c4111b0c572a31bbfa1c5516d1099a7e"
     },
     {
       "path": "en/learning/duke-systems-with-danyang-zhuo/__next._tree.txt",
       "bytes": 635,
-      "sha256": "209572a607a6f86f05705c50c651a10e62bdcd8cd0107f125f5d169b8a93375f"
+      "sha256": "5756b9e2e840f965713dbd735baf311a8c94a53cdd98f38e74fcc7158f72315a"
     },
     {
       "path": "en/learning/duke-systems-with-danyang-zhuo/index.html",
-      "bytes": 33660,
-      "sha256": "7b43c69afc3660c11bbc2880920dcfe107e232a0b3c2e035d42162d6ee5bfe98"
+      "bytes": 33720,
+      "sha256": "90d59872a28a48dc84bef4d2b84c340e0c7b10ccb2ec052b8c3e5206fff88737"
     },
     {
       "path": "en/learning/duke-systems-with-danyang-zhuo/index.txt",
-      "bytes": 21832,
-      "sha256": "445f901b2535c17d54baae737130f8769a44fb3dadbb7fbe16276d081c0f09f8"
+      "bytes": 21927,
+      "sha256": "79b7189b5e7963b22dea966b3aa12040c4111b0c572a31bbfa1c5516d1099a7e"
     },
     {
       "path": "en/learning/google-durham-visit/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 8478,
-      "sha256": "705118e039cca1c6e6ad891080327afece44ba6cb4777ae369e5d8b16c55d80f"
+      "sha256": "1df9a37f8026613b0a4072da52c62813aeb7fbe80d4b899ec2b6058c5137ffb4"
     },
     {
       "path": "en/learning/google-durham-visit/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/learning/google-durham-visit/__next._full.txt",
-      "bytes": 23578,
-      "sha256": "d07c8fb155ac9edd848374887a213249b5081d0c8670dc3b16e477650b33011a"
+      "bytes": 23673,
+      "sha256": "a7c4c988cadd649b35513abaf4655da54c048d21a62d356fcf99142abc8ae8a8"
     },
     {
       "path": "en/learning/google-durham-visit/__next._tree.txt",
       "bytes": 624,
-      "sha256": "da888f7e2a4b70f41334438236b1fe585684f96ed70f1a5dd8b7a01f5565eccd"
+      "sha256": "0615e87f0f0c8c499ac2cf23567428bcb888a8a668e93d182e672ac368161c14"
     },
     {
       "path": "en/learning/google-durham-visit/index.html",
-      "bytes": 36909,
-      "sha256": "599d1592ccb2618ac2c723f2aedd7d251566b9581e255dd0f43e8e2c9716077a"
+      "bytes": 37012,
+      "sha256": "299fe1a5dac880e80c7006fcfe485b265188cc21867dafe1922fad90eedf63e3"
     },
     {
       "path": "en/learning/google-durham-visit/index.txt",
-      "bytes": 23578,
-      "sha256": "d07c8fb155ac9edd848374887a213249b5081d0c8670dc3b16e477650b33011a"
+      "bytes": 23673,
+      "sha256": "a7c4c988cadd649b35513abaf4655da54c048d21a62d356fcf99142abc8ae8a8"
     },
     {
       "path": "en/learning/index.html",
-      "bytes": 55682,
-      "sha256": "838e3d2a5e967ec2a69afac9cf6fb310fd2903ab938a52bb8f98d63193654370"
+      "bytes": 55742,
+      "sha256": "8e2ea4f40c2fa69d9fba5f2baf8e93544ee7f1f137bfb4ea1354ce68efb980ad"
     },
     {
       "path": "en/learning/index.txt",
-      "bytes": 35876,
-      "sha256": "cdbc79179b0bc1ad7a836f88a2c2b1834d57c5878816851f0ace1c51315a0e0a"
+      "bytes": 35971,
+      "sha256": "48aa1b0416d57935f8e803ffe05d0f5fe661e5925858b45b482927380eaabff8"
     },
     {
       "path": "en/learning/nesime-tatbul-text-to-sql-talk/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 9201,
-      "sha256": "fcadd5e22c32c31cb3b93f43d3589459833f077d144d75b14f39d3160db12246"
+      "sha256": "bb8588cdbb98a9468a9138d1c3fd4183fbb6f546279fbd76acb4035681bb44a9"
     },
     {
       "path": "en/learning/nesime-tatbul-text-to-sql-talk/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/learning/nesime-tatbul-text-to-sql-talk/__next._full.txt",
-      "bytes": 24322,
-      "sha256": "76594cf4ddcc99940d8720c82c2677eb2481a04029a1cf83b76fd4785391d672"
+      "bytes": 24417,
+      "sha256": "86ad204d24f6abe828276d486dd2b9bd00da53ad59e8bc1f1fac58a166de35cb"
     },
     {
       "path": "en/learning/nesime-tatbul-text-to-sql-talk/__next._tree.txt",
       "bytes": 635,
-      "sha256": "006c5c4313c6bc7496f0307ef55aa80a6cb29f20f286f68ab3992e7774d2cd07"
+      "sha256": "6ed30135220e3d7add6855abdb90d78eb0ca01a1763fdb6cc52b62bfb429345d"
     },
     {
       "path": "en/learning/nesime-tatbul-text-to-sql-talk/index.html",
-      "bytes": 38376,
-      "sha256": "401537417263c93e8a7d9af09096d17e09fc455ba0973c40cb4683d64a8471c6"
+      "bytes": 38479,
+      "sha256": "f9cc5bd4eda01dbef7ec58637f9048742788e6f78101532c33dd87f8b483d325"
     },
     {
       "path": "en/learning/nesime-tatbul-text-to-sql-talk/index.txt",
-      "bytes": 24322,
-      "sha256": "76594cf4ddcc99940d8720c82c2677eb2481a04029a1cf83b76fd4785391d672"
+      "bytes": 24417,
+      "sha256": "86ad204d24f6abe828276d486dd2b9bd00da53ad59e8bc1f1fac58a166de35cb"
     },
     {
       "path": "en/learning/starship-engineering-inspiration/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 7591,
-      "sha256": "8f90c160e6d966e45204cded0855b03d3585b55ef7ef60bebe2fb055ef7039b4"
+      "sha256": "603d4d56b499f3af4153b8cd8bb382110e941496e918a1d4c2d542e00b2df964"
     },
     {
       "path": "en/learning/starship-engineering-inspiration/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/learning/starship-engineering-inspiration/__next._full.txt",
-      "bytes": 22744,
-      "sha256": "bbf7553f22e78e762fde96ac12c01d703ad14bfecd1b08ce435bf66a3aafdb11"
+      "bytes": 22839,
+      "sha256": "8e8f2d3fb8d33cd85980eb150419a40da7d94cc8aad830caf4350c9321469e66"
     },
     {
       "path": "en/learning/starship-engineering-inspiration/__next._tree.txt",
       "bytes": 637,
-      "sha256": "a8f0ac06fe403b18293db96b01c90a08dd832470f4e53f8186ce1509d4a5709b"
+      "sha256": "ce255abc9f6e1bb3762b2501fe75ae2828a21fd6111ec041d7ec00c7f350e84c"
     },
     {
       "path": "en/learning/starship-engineering-inspiration/index.html",
-      "bytes": 35270,
-      "sha256": "aa0fa052435faa39c576c4d991764ac94c770ceee997ef25191b6beb92b3551c"
+      "bytes": 35373,
+      "sha256": "a3f4c55b44e429aabfaa7f39f43b06cf869dc2fed5bb8d33e60e0329012b59c9"
     },
     {
       "path": "en/learning/starship-engineering-inspiration/index.txt",
-      "bytes": 22744,
-      "sha256": "bbf7553f22e78e762fde96ac12c01d703ad14bfecd1b08ce435bf66a3aafdb11"
+      "bytes": 22839,
+      "sha256": "8e8f2d3fb8d33cd85980eb150419a40da7d94cc8aad830caf4350c9321469e66"
     },
     {
       "path": "en/learning/utah-cs-2420/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5983,
-      "sha256": "a703a9a8472b18e11a5da028eee7cf0262d0b530ce6e3d9c051bfcf7f62342a2"
+      "sha256": "180916860c77db3c294779dec22cc86197133a9b7aadda9bfb2d195295f6aa8c"
     },
     {
       "path": "en/learning/utah-cs-2420/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/learning/utah-cs-2420/__next._full.txt",
-      "bytes": 21110,
-      "sha256": "32cee6b3709a49b636246796f037cfa3c5ba9df700c74466a6a13923bec69e44"
+      "bytes": 21205,
+      "sha256": "bbaf86dc389ea3f8dbc6f9bc82464ea5d4d7810a48f22b9df9f6fff1a72646a6"
     },
     {
       "path": "en/learning/utah-cs-2420/__next._tree.txt",
       "bytes": 617,
-      "sha256": "02e2b1ea21d870dfa983f77f7918d78832781bbf00af8311bfb45a8e81db2c07"
+      "sha256": "c891e52c6efd1d7e4e5b7b9efcded9b9befb9358eb9e2b2bf6901d9dfade7c40"
     },
     {
       "path": "en/learning/utah-cs-2420/index.html",
-      "bytes": 32271,
-      "sha256": "0efef0d9274ab9d1055f08f046e5df5e8f0f077a12d5811084895997e06e0e2d"
+      "bytes": 32374,
+      "sha256": "f8e5be0b79ad14789f85bbdd92bea08f5efb68534f7a2fdeca9f33daba837b47"
     },
     {
       "path": "en/learning/utah-cs-2420/index.txt",
-      "bytes": 21110,
-      "sha256": "32cee6b3709a49b636246796f037cfa3c5ba9df700c74466a6a13923bec69e44"
+      "bytes": 21205,
+      "sha256": "bbaf86dc389ea3f8dbc6f9bc82464ea5d4d7810a48f22b9df9f6fff1a72646a6"
     },
     {
       "path": "en/learning/utah-cs-3540/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6510,
-      "sha256": "268ec8fd78e4aff3b48ea57eb76d1dc4e715606ed3a186c0919bda75279800c3"
+      "sha256": "4a01f2c2ebbd798f05c6cf40fefe3851e280c8b035226492dbe0890e9af77789"
     },
     {
       "path": "en/learning/utah-cs-3540/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/learning/utah-cs-3540/__next._full.txt",
-      "bytes": 21637,
-      "sha256": "6b82df2d116c783f29e2d43e07e3b6d04c12f1becac00f77d48e0162dbfae85e"
+      "bytes": 21732,
+      "sha256": "51e5317b2d528c444f69d7ec701625bfd5f2048ff9ce214f3dd72e6f9ce5863f"
     },
     {
       "path": "en/learning/utah-cs-3540/__next._tree.txt",
       "bytes": 617,
-      "sha256": "d4aad9d8b9c175ce1661ee5983b9dce165f0a73cfcd9e10b9a0538fd2bf2683e"
+      "sha256": "1fab9fc3d3abd5490e116b3dd7baf39b6013291d327527c96e511e502f4878eb"
     },
     {
       "path": "en/learning/utah-cs-3540/index.html",
-      "bytes": 33270,
-      "sha256": "15ec67bff79bcb17ee853ce63a78119daac1dac709f12efc3351431ecf3d4ee5"
+      "bytes": 33416,
+      "sha256": "3156bc77282a95b9702d865ec072f2af49500c053e9394c5ad49ce4c59da71a9"
     },
     {
       "path": "en/learning/utah-cs-3540/index.txt",
-      "bytes": 21637,
-      "sha256": "6b82df2d116c783f29e2d43e07e3b6d04c12f1becac00f77d48e0162dbfae85e"
+      "bytes": 21732,
+      "sha256": "51e5317b2d528c444f69d7ec701625bfd5f2048ff9ce214f3dd72e6f9ce5863f"
     },
     {
       "path": "en/learning/utah-cs-4400/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5485,
-      "sha256": "7d5a40ab17c97ba78a7a623e43fbcec91757a19255ca8b312b72486ec898b862"
+      "sha256": "ffebc091228457dbfbe4ddd252a0aeb70a730147b5a63c83db99280f6f486251"
     },
     {
       "path": "en/learning/utah-cs-4400/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/learning/utah-cs-4400/__next._full.txt",
-      "bytes": 20612,
-      "sha256": "0d19ad73d287a7bb320e6a7555a2d4b3f10a5355a64b6d86c038537ff3778f21"
+      "bytes": 20707,
+      "sha256": "8191e99f9069757f2e0472df5b59087a8beff42e7c78d206734ed23ee0600f1a"
     },
     {
       "path": "en/learning/utah-cs-4400/__next._tree.txt",
       "bytes": 617,
-      "sha256": "ae777df17eca1114681c6adf360344ba0dac7bd81728174dbc9250ff361a0212"
+      "sha256": "f101ab27f59bfb9b2e797794ea2fdc4fc6573947d4b94095ed5a100d8662a0b2"
     },
     {
       "path": "en/learning/utah-cs-4400/index.html",
-      "bytes": 31318,
-      "sha256": "8bf5aa7c924d22b0f013572b747b3a7665f3fb71c912abdfdfa5b67e21c31c8e"
+      "bytes": 31421,
+      "sha256": "d2565e15a0ea32fbe0a95db8f4084ffb116977ccfead8a308c420035c09ef0a9"
     },
     {
       "path": "en/learning/utah-cs-4400/index.txt",
-      "bytes": 20612,
-      "sha256": "0d19ad73d287a7bb320e6a7555a2d4b3f10a5355a64b6d86c038537ff3778f21"
+      "bytes": 20707,
+      "sha256": "8191e99f9069757f2e0472df5b59087a8beff42e7c78d206734ed23ee0600f1a"
     },
     {
       "path": "en/learning/utah-cs-5530/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5504,
-      "sha256": "c2d6b720f26a974ed3dcf74abcf0eb125a0a2977f5c79ca25412a87d09a953ba"
+      "sha256": "30820ae4e82e128c0fe40b9cf6c5788411ff10080448cd3d330734b3f6f8f275"
     },
     {
       "path": "en/learning/utah-cs-5530/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/learning/utah-cs-5530/__next._full.txt",
-      "bytes": 20631,
-      "sha256": "a0b52f2772bd36b08bf466f5285a5bebaab928a7ea204de10a142b03a56b79af"
+      "bytes": 20726,
+      "sha256": "271ab34b1a2e855476bec48fad2e367e1fbdc3e1d59fdd008c44e813b2b74f4f"
     },
     {
       "path": "en/learning/utah-cs-5530/__next._tree.txt",
       "bytes": 617,
-      "sha256": "2b5141f4e9ad6ec317eec43c66f95345a4b219f2a6545f28be895d50cfd5474c"
+      "sha256": "86cc813b51af125be34be84159fe364a520a0a438e02c801765542effa1e4f68"
     },
     {
       "path": "en/learning/utah-cs-5530/index.html",
-      "bytes": 31356,
-      "sha256": "62f0604fac9ee3e1cc4991d7eab0c812bc72792e40d4b44a29e0a27cb3f3b978"
+      "bytes": 31502,
+      "sha256": "1bbc3495f4ae2c42f121be432e8fa0f14cd5d7598f37531edb656a733c49dc88"
     },
     {
       "path": "en/learning/utah-cs-5530/index.txt",
-      "bytes": 20631,
-      "sha256": "a0b52f2772bd36b08bf466f5285a5bebaab928a7ea204de10a142b03a56b79af"
+      "bytes": 20726,
+      "sha256": "271ab34b1a2e855476bec48fad2e367e1fbdc3e1d59fdd008c44e813b2b74f4f"
     },
     {
       "path": "en/learning/utah-writing-critical-thinking/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6083,
-      "sha256": "9ace9b3d2b2fdc5e469d12c0671ba5266cdcb42c7a3f5a1bb4487f84c073fcda"
+      "sha256": "99d818d610da28809ed428f3ff7ae67638dcdd6888f0b6f34b2d1f7a63a70857"
     },
     {
       "path": "en/learning/utah-writing-critical-thinking/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/learning/utah-writing-critical-thinking/__next._full.txt",
-      "bytes": 21228,
-      "sha256": "25a7762d7b29f65786199258d2aae10dc01d36f32c558fff407f784efcc0aae1"
+      "bytes": 21323,
+      "sha256": "449f43579d448ccafc9b380d27f68adc76afe906fbbd9204743f8a8c1a40f3b7"
     },
     {
       "path": "en/learning/utah-writing-critical-thinking/__next._tree.txt",
       "bytes": 635,
-      "sha256": "7042708b45e3b6e1d5a80f1285a7fd6846e939cbe81b5d0707484ea6d20b6ecc"
+      "sha256": "c9ec4dc93c3d5ce7bdb30254d65aa4226ba53992eac450ec17fa45ae47f18331"
     },
     {
       "path": "en/learning/utah-writing-critical-thinking/index.html",
-      "bytes": 32497,
-      "sha256": "b99e67305bd378a95d13deed7ffa2a14d19a82a60279503a57580581a075bcae"
+      "bytes": 32557,
+      "sha256": "a3a70d2f3a0f311c570fbb7bc2f4e1e0a4d3503c491af7300b0159dd0700e940"
     },
     {
       "path": "en/learning/utah-writing-critical-thinking/index.txt",
-      "bytes": 21228,
-      "sha256": "25a7762d7b29f65786199258d2aae10dc01d36f32c558fff407f784efcc0aae1"
+      "bytes": 21323,
+      "sha256": "449f43579d448ccafc9b380d27f68adc76afe906fbbd9204743f8a8c1a40f3b7"
     },
     {
       "path": "en/life/__next.$d$locale.$oc$segments.__PAGE__.txt",
-      "bytes": 33487,
-      "sha256": "6dafed95066250065a7bb2420296033b0ec40d02b53d04a3f56f340908527be9"
+      "bytes": 33582,
+      "sha256": "be65c3015e41d6e0bf6270bb2852d9f261ff2e360648552d5c6d91d0c51bdfbc"
     },
     {
       "path": "en/life/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/life/__next._full.txt",
-      "bytes": 40115,
-      "sha256": "4b73adaa3b870f4c07fbeffeee5bf2380cc440a8c6542cb7c888df3af1fa5960"
+      "bytes": 40278,
+      "sha256": "18566341757214353c505d9ae44270737a0dab3d130870e71ae871ac38ce3596"
     },
     {
       "path": "en/life/__next._tree.txt",
       "bytes": 600,
-      "sha256": "e6cecb4f2dae753305b589cc744d163b7748cb67325cf7e09f8052831aeb7bb3"
+      "sha256": "25dd51378da47a3d8bb71a17f4a38c5604ccff7f6587057ea05a7664a1fef881"
     },
     {
       "path": "en/life/index.html",
-      "bytes": 70525,
-      "sha256": "3875a521ae58704c7a32bf59cd8843cdd61ed66a125b1e65bd85128b246d4512"
+      "bytes": 70662,
+      "sha256": "25c3f2d7481ce33f286f47f0e099e552dd6788efede6687512aa5f2fa38ff6e3"
     },
     {
       "path": "en/life/index.txt",
-      "bytes": 40115,
-      "sha256": "4b73adaa3b870f4c07fbeffeee5bf2380cc440a8c6542cb7c888df3af1fa5960"
+      "bytes": 40278,
+      "sha256": "18566341757214353c505d9ae44270737a0dab3d130870e71ae871ac38ce3596"
     },
     {
       "path": "en/publications/iteration-without-elaboration/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6481,
-      "sha256": "550657a7fe4b724a95ece95cafb8dd66bacacc762b5894e4cdcfe9ebd0110d2f"
+      "sha256": "f9a4a830b425f60065bb6d4f6e855c12709176ba4858966fd9cd3ec631cd706b"
     },
     {
       "path": "en/publications/iteration-without-elaboration/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/publications/iteration-without-elaboration/__next._full.txt",
-      "bytes": 21629,
-      "sha256": "beb4d55224f3c0ad8243ff69310a0e19ca60feab88ff95743e4ccc4b12a9af73"
+      "bytes": 21724,
+      "sha256": "b5288290b6e27863fadbbfc18f6a8e66d32a9a042159b12c8c9a459ed2d1d966"
     },
     {
       "path": "en/publications/iteration-without-elaboration/__next._tree.txt",
       "bytes": 638,
-      "sha256": "a832180b9ba6706bb4f846db7c0e11737333503e155b57d61720b563fa5ca336"
+      "sha256": "1bf3cbb348b416212f0460443dd8460d0b4dd2ac6f70e8a4936104ddf3efabce"
     },
     {
       "path": "en/publications/iteration-without-elaboration/index.html",
-      "bytes": 33183,
-      "sha256": "521707ef8ce58eec019e1b59b2e80fc60f5f2bf8a4915b59151df5f1700ae99d"
+      "bytes": 33286,
+      "sha256": "f7dcac2275275ba1a65560ded1800f4c1c9e52eefee27e8d1f236f45d5d7c38a"
     },
     {
       "path": "en/publications/iteration-without-elaboration/index.txt",
-      "bytes": 21629,
-      "sha256": "beb4d55224f3c0ad8243ff69310a0e19ca60feab88ff95743e4ccc4b12a9af73"
+      "bytes": 21724,
+      "sha256": "b5288290b6e27863fadbbfc18f6a8e66d32a9a042159b12c8c9a459ed2d1d966"
     },
     {
       "path": "en/publications/prompt-engineering-charts/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6518,
-      "sha256": "0e9b9d9a79cfed2f8f4424102d50c14a7c441a0ea127f9f07518492b9574e8ee"
+      "sha256": "ff91441f362ded3e759527febb79626b661a0bedd513295eed307ac8debedf4e"
     },
     {
       "path": "en/publications/prompt-engineering-charts/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/publications/prompt-engineering-charts/__next._full.txt",
-      "bytes": 21662,
-      "sha256": "0c6fa73e1541a1036677022f6706f6c3b9796a6c14c841c1fc39af4cf02bb56f"
+      "bytes": 21757,
+      "sha256": "eb01136c1ffb5ae34bac492dbd7a1813466eecb60ea4c26441fbacbd24ad5947"
     },
     {
       "path": "en/publications/prompt-engineering-charts/__next._tree.txt",
       "bytes": 634,
-      "sha256": "bffb0f5b1ffb0602fda6948fb38fad6484fe4f7be1f402967936e97ba58ac0c6"
+      "sha256": "deb71eaf406ec97397c1e9ac3b191661d2c96ef8257113423f314ca8ad563742"
     },
     {
       "path": "en/publications/prompt-engineering-charts/index.html",
-      "bytes": 33284,
-      "sha256": "2e80dad11a83f1b62233b69ae4fbc9ebe510227543797d1c4c1d729fd0dded43"
+      "bytes": 33344,
+      "sha256": "809252500922df5879e7a4735ead33e4239367ef2a83bb62dde9fc908aaca581"
     },
     {
       "path": "en/publications/prompt-engineering-charts/index.txt",
-      "bytes": 21662,
-      "sha256": "0c6fa73e1541a1036677022f6706f6c3b9796a6c14c841c1fc39af4cf02bb56f"
+      "bytes": 21757,
+      "sha256": "eb01136c1ffb5ae34bac492dbd7a1813466eecb60ea4c26441fbacbd24ad5947"
     },
     {
       "path": "en/publications/reliable-auditable-ehr/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 9163,
-      "sha256": "88010c8bc3db9ee08347a062ff0dc4b907ebea97a8b252879747144657de0ad8"
+      "sha256": "ee8c896f1a2f985986c970c2414a5d6f67a6936da0793a5f209007a9fc9d8e50"
     },
     {
       "path": "en/publications/reliable-auditable-ehr/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/publications/reliable-auditable-ehr/__next._full.txt",
-      "bytes": 24274,
-      "sha256": "16a6e96c3a4254eb7407778ca90c666ff1681319ec3baf365ab65408b9a9f5aa"
+      "bytes": 24369,
+      "sha256": "b3c047ceb81c1727cd07fbcf39289eec65942007e95396bf0d981eee20023990"
     },
     {
       "path": "en/publications/reliable-auditable-ehr/__next._tree.txt",
       "bytes": 631,
-      "sha256": "82903803c9a9c1009c272b345ad13530953b7a3f141004044b41e66925ab9d2a"
+      "sha256": "2edf603bf1a182a867a0d9aeae2938e72accc5d2ceb99b45820783a057b645da"
     },
     {
       "path": "en/publications/reliable-auditable-ehr/index.html",
-      "bytes": 38585,
-      "sha256": "3d6c00ad16fd611036a4deac8d288ee649249017c8ef7bf86772c4d8726e553e"
+      "bytes": 38688,
+      "sha256": "60f5861596da5f64d7a05f99cc123d2a7ba33a2679286f18374d9f74f1baa339"
     },
     {
       "path": "en/publications/reliable-auditable-ehr/index.txt",
-      "bytes": 24274,
-      "sha256": "16a6e96c3a4254eb7407778ca90c666ff1681319ec3baf365ab65408b9a9f5aa"
+      "bytes": 24369,
+      "sha256": "b3c047ceb81c1727cd07fbcf39289eec65942007e95396bf0d981eee20023990"
     },
     {
       "path": "en/reflections/__next.$d$locale.$oc$segments.__PAGE__.txt",
-      "bytes": 7040,
-      "sha256": "91d9a78e43d0dbbbf1f69d74318481d742d9d6550e6d3cebadeea3b8c332301e"
+      "bytes": 7613,
+      "sha256": "125d72e38adbd7ef2270eedc40ece3e3e651c7e0b6ced699881de5330215d492"
     },
     {
       "path": "en/reflections/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/reflections/__next._full.txt",
-      "bytes": 22159,
-      "sha256": "dddc4ae37d964ae8d37d2cffa2c684641eec858f4dbabbe8f2768684734c0233"
+      "bytes": 22828,
+      "sha256": "51eb492e05f2bd6ea5e77c414c252b6a775fff89cad2ee92ba2bcfc722148ca2"
     },
     {
       "path": "en/reflections/__next._tree.txt",
       "bytes": 607,
-      "sha256": "ff8aa915f6443ecbd6466380a1b239b39895083dac24f398d661389b99a4b6f4"
+      "sha256": "4044364d358861ffee73b2c1307444b019913d72ce35684986be9a706191e9c0"
     },
     {
       "path": "en/reflections/building-beyond-software-in-the-age-of-ai/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6166,
-      "sha256": "4babe0e6cc52ed4bba391d18f5e3f3923f4a2f954f551d72c8103e1bd9694642"
+      "sha256": "1453b358cbd0c40bc87ee3d25338c9ee5e5fc102ee539ba2fae8370286cdee6b"
     },
     {
       "path": "en/reflections/building-beyond-software-in-the-age-of-ai/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/reflections/building-beyond-software-in-the-age-of-ai/__next._full.txt",
-      "bytes": 21325,
-      "sha256": "a5de2de49924f6e4cbab8a66829f5e5c1e7499a73835baac4f596ab68ba246dd"
+      "bytes": 21420,
+      "sha256": "95b6354ad7c818c299f0538107f0ae9249fd720f90e1f4bd4d6545dda52214e9"
     },
     {
       "path": "en/reflections/building-beyond-software-in-the-age-of-ai/__next._tree.txt",
       "bytes": 649,
-      "sha256": "19118949c0296dad94ba207d56c60200401dd44f5e92b7b3344ed6a30b0ba1d8"
+      "sha256": "e3e1a70fa1c8ba7fefa03bc45a8e4633e5d543b49b24b1f46093e648938c213f"
     },
     {
       "path": "en/reflections/building-beyond-software-in-the-age-of-ai/index.html",
-      "bytes": 32809,
-      "sha256": "ebc26c867d8d1cc32539a10d061f7f940528a34fa49580b30015d7ab28f71c73"
+      "bytes": 32912,
+      "sha256": "592f62f0d12e0d4a11f002db7ffbc20864004d421872a82ac237fc44b756499f"
     },
     {
       "path": "en/reflections/building-beyond-software-in-the-age-of-ai/index.txt",
-      "bytes": 21325,
-      "sha256": "a5de2de49924f6e4cbab8a66829f5e5c1e7499a73835baac4f596ab68ba246dd"
+      "bytes": 21420,
+      "sha256": "95b6354ad7c818c299f0538107f0ae9249fd720f90e1f4bd4d6545dda52214e9"
     },
     {
       "path": "en/reflections/how-i-think-about-society/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5284,
-      "sha256": "ae8cf0e10bec86906542d0f472d7accba6417bcff5cdd1f1647d124fa45d6876"
+      "sha256": "a1d988b92d8e729e7506246d5cf10d80ae7aa9d5f9f602f3c59646f7a4649ea5"
     },
     {
       "path": "en/reflections/how-i-think-about-society/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/reflections/how-i-think-about-society/__next._full.txt",
-      "bytes": 20427,
-      "sha256": "ca9f9ba66f516f401fdf595c858a54db9599ded142a1495c29fd5bb9f4a609f7"
+      "bytes": 20522,
+      "sha256": "78817e862406088d995d9b3d3828f4c8b1cd2a0982cb350e97e2edc7a6b84976"
     },
     {
       "path": "en/reflections/how-i-think-about-society/__next._tree.txt",
       "bytes": 633,
-      "sha256": "b15014a2d4ede12a8e9d6af1a59eca073b95369d9d789cbbeba791c0b4ab0989"
+      "sha256": "8ca3259d8b66f99e6dd5f26f6a970fdb6db8e438f078acab40d42174b47b774a"
     },
     {
       "path": "en/reflections/how-i-think-about-society/index.html",
-      "bytes": 31042,
-      "sha256": "4a5b007268c5b6ef08152989b444997b3c2df51e858b6d8e10c1db230c913dee"
+      "bytes": 31145,
+      "sha256": "ead07221afb094aead26bb329c789fd0b205983a911e2cd7857780dedb866771"
     },
     {
       "path": "en/reflections/how-i-think-about-society/index.txt",
-      "bytes": 20427,
-      "sha256": "ca9f9ba66f516f401fdf595c858a54db9599ded142a1495c29fd5bb9f4a609f7"
+      "bytes": 20522,
+      "sha256": "78817e862406088d995d9b3d3828f4c8b1cd2a0982cb350e97e2edc7a6b84976"
     },
     {
       "path": "en/reflections/human-value-in-an-automated-world/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5318,
-      "sha256": "dd107e11d21fe262034a3d29f4ed56d4f0765eb63f3bd3502d08419aa24b9c01"
+      "sha256": "2dfb3c8044ef9b442af98b1b186bf1cde670854316fbe2f578f44e51da56f844"
     },
     {
       "path": "en/reflections/human-value-in-an-automated-world/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/reflections/human-value-in-an-automated-world/__next._full.txt",
-      "bytes": 20469,
-      "sha256": "a3a89dcfcf5edbc55c6311255f39b9657a76ef57bd2f9f3d32e50ba754dea990"
+      "bytes": 20564,
+      "sha256": "cd78ddc0522ac9a950531736ffeae15025bfde8a503480ef4d02f36689562d0e"
     },
     {
       "path": "en/reflections/human-value-in-an-automated-world/__next._tree.txt",
       "bytes": 641,
-      "sha256": "82f4164868a0e385c831067b6619ce9ebbbb362f96b68ac729103b93fd1b36c3"
+      "sha256": "88dc65834321589546023b7254430322e73d47700218309802f58cc446a90796"
     },
     {
       "path": "en/reflections/human-value-in-an-automated-world/index.html",
-      "bytes": 31118,
-      "sha256": "204bc0b52b6b4922322189cfdc3f5a9032421e81ab9a951bc0a642328aae5f32"
+      "bytes": 31221,
+      "sha256": "756586f0a321823496fb86f6c1c9a1690d4bc6d3c8db0a53e4e27701e8611aca"
     },
     {
       "path": "en/reflections/human-value-in-an-automated-world/index.txt",
-      "bytes": 20469,
-      "sha256": "a3a89dcfcf5edbc55c6311255f39b9657a76ef57bd2f9f3d32e50ba754dea990"
+      "bytes": 20564,
+      "sha256": "cd78ddc0522ac9a950531736ffeae15025bfde8a503480ef4d02f36689562d0e"
     },
     {
       "path": "en/reflections/index.html",
-      "bytes": 33845,
-      "sha256": "79c7165c1aa990f96989e1fb8dbb62d029bad944baef9f7bea1ce907d2653088"
+      "bytes": 34938,
+      "sha256": "66164a39f4bb28ac1c9aa4044d4eced8efbd8fbef0ee27a111e228c0d0be341b"
     },
     {
       "path": "en/reflections/index.txt",
-      "bytes": 22159,
-      "sha256": "dddc4ae37d964ae8d37d2cffa2c684641eec858f4dbabbe8f2768684734c0233"
+      "bytes": 22828,
+      "sha256": "51eb492e05f2bd6ea5e77c414c252b6a775fff89cad2ee92ba2bcfc722148ca2"
     },
     {
       "path": "en/reflections/the-kind-of-business-i-want-to-build/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5535,
-      "sha256": "5afaafd36694f17e64e4dee86b4bc7dca5f4092395b05566bf9646e7caaa256b"
+      "sha256": "f7cc0e4ce37b28c3e9a24c9cfdb48fdb0af4f0c16ad2d27bf1eac7be43f6a05a"
     },
     {
       "path": "en/reflections/the-kind-of-business-i-want-to-build/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/reflections/the-kind-of-business-i-want-to-build/__next._full.txt",
-      "bytes": 20689,
-      "sha256": "6ce15497c3be05d76559bfa697bb0f0dade9919d6b4eae80bca4095d1f7e894c"
+      "bytes": 20784,
+      "sha256": "b2b075b1f278320cf99d04ffe9ef247646698d34845e0926ec9d3d3695e03827"
     },
     {
       "path": "en/reflections/the-kind-of-business-i-want-to-build/__next._tree.txt",
       "bytes": 644,
-      "sha256": "29909b4125b1376f689be7f2a76d1e3e0b9aca9c15a7dae7e7ee8d64cfae20a1"
+      "sha256": "c5bce8a516135cfef30669a8a10cd6ae8df3fbc7614563aa982d9a4de43069fa"
     },
     {
       "path": "en/reflections/the-kind-of-business-i-want-to-build/index.html",
-      "bytes": 31539,
-      "sha256": "fab16ecad2a5776b89b9b0854aa818bc87b4a0a76509b6d5f594f6716885aa2a"
+      "bytes": 31642,
+      "sha256": "2744047a0bf7c6d1c4a1db93e2f11bb04a51fba625dd034ecbf1c79c947c871d"
     },
     {
       "path": "en/reflections/the-kind-of-business-i-want-to-build/index.txt",
-      "bytes": 20689,
-      "sha256": "6ce15497c3be05d76559bfa697bb0f0dade9919d6b4eae80bca4095d1f7e894c"
+      "bytes": 20784,
+      "sha256": "b2b075b1f278320cf99d04ffe9ef247646698d34845e0926ec9d3d3695e03827"
     },
     {
       "path": "en/reflections/universities-in-the-age-of-ai/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5526,
-      "sha256": "535e771d665f4e9fc310b1680bcf704450962b11063153954484b2412cdf5e48"
+      "sha256": "5eea9ec5a6480b20bc18ea826c2b55953b523bdfb30516ab2474f4beea9d0c4a"
     },
     {
       "path": "en/reflections/universities-in-the-age-of-ai/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/reflections/universities-in-the-age-of-ai/__next._full.txt",
-      "bytes": 20673,
-      "sha256": "e220e150ebc74edb441a9bace2276ce3a5ae2670dcffde469e97a6bd20d9d550"
+      "bytes": 20768,
+      "sha256": "1882a64c58249a35638c8cd85105815f172905e4550997a07b6c29eca9777a91"
     },
     {
       "path": "en/reflections/universities-in-the-age-of-ai/__next._tree.txt",
       "bytes": 637,
-      "sha256": "39d287b3976792f73255a14547a1132257b09756f270f7554a5f59d597745743"
+      "sha256": "61f27220b33c74d702fd08dcdb652595a8a8bb524343ba9854a1a324d014c70d"
     },
     {
       "path": "en/reflections/universities-in-the-age-of-ai/index.html",
-      "bytes": 31573,
-      "sha256": "5f5080dcd5dd1510709f961955a4e583a0e0489aaa7171144d2a6d76936874ef"
+      "bytes": 31633,
+      "sha256": "f9e35bf3d5ad4b5c6932b6b10a9b6626a96ab35ac9a47b254e3c42cb54883c57"
     },
     {
       "path": "en/reflections/universities-in-the-age-of-ai/index.txt",
-      "bytes": 20673,
-      "sha256": "e220e150ebc74edb441a9bace2276ce3a5ae2670dcffde469e97a6bd20d9d550"
+      "bytes": 20768,
+      "sha256": "1882a64c58249a35638c8cd85105815f172905e4550997a07b6c29eca9777a91"
+    },
+    {
+      "path": "en/reflections/what-ai-agents-mean-for-computer-work/__next.$d$locale.$oc$segments.__PAGE__.txt",
+      "bytes": 6136,
+      "sha256": "52e095b79a696bc1b87f3c962fd40cbd6f1cc3e03e334f359f3a4e61fa8a091b"
+    },
+    {
+      "path": "en/reflections/what-ai-agents-mean-for-computer-work/__next.$d$locale.txt",
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
+    },
+    {
+      "path": "en/reflections/what-ai-agents-mean-for-computer-work/__next._full.txt",
+      "bytes": 21386,
+      "sha256": "e83ee8cfd6c0e5e098141e50feef89cb0b8d3d8402955de2183c1b1d4a205d0e"
+    },
+    {
+      "path": "en/reflections/what-ai-agents-mean-for-computer-work/__next._tree.txt",
+      "bytes": 645,
+      "sha256": "14ab64b3709ecbf4a5f388060d7600c6214229927da1df931fa385c0cbae21b1"
+    },
+    {
+      "path": "en/reflections/what-ai-agents-mean-for-computer-work/index.html",
+      "bytes": 32848,
+      "sha256": "a3c4c638b3f392ccfbca057400d21365b50f2640a899f9377da756924198b27f"
+    },
+    {
+      "path": "en/reflections/what-ai-agents-mean-for-computer-work/index.txt",
+      "bytes": 21386,
+      "sha256": "e83ee8cfd6c0e5e098141e50feef89cb0b8d3d8402955de2183c1b1d4a205d0e"
     },
     {
       "path": "en/research/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 12514,
-      "sha256": "4d1cff4b2da6257841ce6645aa78dc99e2148e273794562b5fce70e30fad2965"
+      "sha256": "d62fd021bb654f66e8ce7387639295243650b2b622e128cc89084c71a8060cd3"
     },
     {
       "path": "en/research/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/research/__next._full.txt",
-      "bytes": 27601,
-      "sha256": "ea60d111596144fd8dd3729b9fba675e28be5e1c590597aa3f8fd49fd0546804"
+      "bytes": 27696,
+      "sha256": "a2bbc7e42621df0999e03886a7241ae4235e2722961e7bb85121d9795b413018"
     },
     {
       "path": "en/research/__next._tree.txt",
       "bytes": 604,
-      "sha256": "0dd3128c1ea66346b8232f789ddacefb0d16e2eecd0d4e5934319c371f7b2750"
+      "sha256": "764284ad111bdfb709f02344406f21d3bc4e9cbfe29db3f6680eedf54d7340d9"
     },
     {
       "path": "en/research/index.html",
-      "bytes": 42985,
-      "sha256": "d29d032eceee4d451b34e5fe001db4e848009b34e739e1e3b1d0b81fbbcc1720"
+      "bytes": 43045,
+      "sha256": "700a50f167eb51e6aedb7ff612b5e1f4199da0d30ce40f5a5aa03762460b8205"
     },
     {
       "path": "en/research/index.txt",
-      "bytes": 27601,
-      "sha256": "ea60d111596144fd8dd3729b9fba675e28be5e1c590597aa3f8fd49fd0546804"
+      "bytes": 27696,
+      "sha256": "a2bbc7e42621df0999e03886a7241ae4235e2722961e7bb85121d9795b413018"
     },
     {
       "path": "en/work/__next.$d$locale.$oc$segments.__PAGE__.txt",
-      "bytes": 17601,
-      "sha256": "2de7c785a0ba0ad912a2c2052b11317267ac9a3d41d12df3892d535020543f25"
+      "bytes": 22763,
+      "sha256": "c30baf7d012567add20da6b1e849cf4bf16bf5ef763c0db540cda4ca0535f4a3"
     },
     {
       "path": "en/work/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/work/__next._full.txt",
-      "bytes": 32684,
-      "sha256": "4618cc5515799680871c7de0e0611d322c8869274f9dab71789a52cec8f9eab3"
+      "bytes": 37941,
+      "sha256": "4208e36774d888681629796481943061ac6c83d6983ecb7aa817ef33635c10a3"
     },
     {
       "path": "en/work/__next._tree.txt",
       "bytes": 600,
-      "sha256": "46b8cc5b83edf9acd83a1e39837b30af40a282087278c2df4389c72ddd15be2f"
+      "sha256": "3f28dfa4c709451174bc128c82c89dd95631a1d181f220a61356238e863da71e"
     },
     {
       "path": "en/work/campusworks/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 7892,
-      "sha256": "22a6b76a4075dd9748e8adab9aea636d8e14b9a23bcea015046890f9db4d4b30"
+      "sha256": "57b84875afbddad616a0f6090fc90f741c45fc156cc9ea4fe1a060eae6d89505"
     },
     {
       "path": "en/work/campusworks/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/work/campusworks/__next._full.txt",
-      "bytes": 23014,
-      "sha256": "15c0fe2b12da193c5a3c05d694c40be7ac83fd622c7b96e51b6c458cd3e443f3"
+      "bytes": 23109,
+      "sha256": "58a1d783aba53e52a2b16205b3cc71189eea0a33ac6f852e4cdb16eb7a9c3434"
     },
     {
       "path": "en/work/campusworks/__next._tree.txt",
       "bytes": 612,
-      "sha256": "d29f1645d65518d1bb38ce297d65294ece0ea9def631bbe458c4a94fd9eb03f5"
+      "sha256": "bed8412059da4e014b11ea7cafd4841a19fc203b2c833fdbf6e1ef7be6663ad3"
     },
     {
       "path": "en/work/campusworks/index.html",
-      "bytes": 35682,
-      "sha256": "86a1237607f6493e1391cad670b316fb7e0da0ef8f286dd2ade4bf146c1f619a"
+      "bytes": 35785,
+      "sha256": "dc8f71727396acb5a8f84e90a4dc942a7d3ea0225af41b1f88f7c2dca2a7e8a6"
     },
     {
       "path": "en/work/campusworks/index.txt",
-      "bytes": 23014,
-      "sha256": "15c0fe2b12da193c5a3c05d694c40be7ac83fd622c7b96e51b6c458cd3e443f3"
+      "bytes": 23109,
+      "sha256": "58a1d783aba53e52a2b16205b3cc71189eea0a33ac6f852e4cdb16eb7a9c3434"
     },
     {
       "path": "en/work/index.html",
-      "bytes": 50185,
-      "sha256": "94ae896bc7086050a968c3301997486758d3d05a6f6238ad8c1285c392728fa2"
+      "bytes": 58396,
+      "sha256": "11fcae3ae63074d11f0ba0433a8f572966548a38ec65a13d06f7b1c9c6c9e7fe"
     },
     {
       "path": "en/work/index.txt",
-      "bytes": 32684,
-      "sha256": "4618cc5515799680871c7de0e0611d322c8869274f9dab71789a52cec8f9eab3"
+      "bytes": 37941,
+      "sha256": "4208e36774d888681629796481943061ac6c83d6983ecb7aa817ef33635c10a3"
     },
     {
       "path": "en/work/polyglotdra-secbench/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6511,
-      "sha256": "bac798a9e0ff6abb48296b2c95a6fb47ce23ba2e77186c6a5316698ed593b064"
+      "sha256": "cd058538f508bd8e6f8ce034a9e0232651727a4e383fa3861a9cd7850f7cee44"
     },
     {
       "path": "en/work/polyglotdra-secbench/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/work/polyglotdra-secbench/__next._full.txt",
-      "bytes": 21642,
-      "sha256": "286450ceee00b9a20edd08715da5c4ecf21fe1261a4b4e5154fcd6ae08c7ad22"
+      "bytes": 21737,
+      "sha256": "de8e17386e1116eb98eff878ab824a4f9f119926fde1bba3d5b4e2c1949c70b5"
     },
     {
       "path": "en/work/polyglotdra-secbench/__next._tree.txt",
       "bytes": 621,
-      "sha256": "542f509df67352c1ec35730d0a90dd52140a303f597c2fd5cb702f9da0e4ddcc"
+      "sha256": "35e8f0b5d391c2b914bc43c5feac5a4e727cb005652609ed907a07904292d327"
     },
     {
       "path": "en/work/polyglotdra-secbench/index.html",
-      "bytes": 33182,
-      "sha256": "6a676778d7437f5a84eaf29a4f5914032c3b7f19752d8a027aeae77715e8110a"
+      "bytes": 33242,
+      "sha256": "6b8c9994500168446551daf12aae3733a28861bc22489846cd76296649df364e"
     },
     {
       "path": "en/work/polyglotdra-secbench/index.txt",
-      "bytes": 21642,
-      "sha256": "286450ceee00b9a20edd08715da5c4ecf21fe1261a4b4e5154fcd6ae08c7ad22"
+      "bytes": 21737,
+      "sha256": "de8e17386e1116eb98eff878ab824a4f9f119926fde1bba3d5b4e2c1949c70b5"
     },
     {
       "path": "en/work/queuehub/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 7889,
-      "sha256": "c2533926606183c3e6c9d0c396772344ee273ccf9081c6567199768d405a576d"
+      "sha256": "d8e56ed5f20da1488ee534bfebd238b470bb9a9a851737ce767023db2abe92ef"
     },
     {
       "path": "en/work/queuehub/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/work/queuehub/__next._full.txt",
-      "bytes": 23008,
-      "sha256": "48e97c9909ccd6fac1209db07374c41eab0f4a29f66006ce834838f43f70ec26"
+      "bytes": 23103,
+      "sha256": "8bb44f0adc7de292927a35676301faed87a71ea10cd1f6061e89d83b22703fb2"
     },
     {
       "path": "en/work/queuehub/__next._tree.txt",
       "bytes": 609,
-      "sha256": "842cc2d3becb082fa47f0bae7c6181a87be6842e5307922647508b3effb1b9ba"
+      "sha256": "fdfe18a28e165f3b9b8b6172f3d6f7d39b03c62d6ea99f5564bbffabb6870a87"
     },
     {
       "path": "en/work/queuehub/index.html",
-      "bytes": 35673,
-      "sha256": "f35811fb91c2e4ec2543a13f739c575a0e5d5054a08d69ed1418d84741b120d2"
+      "bytes": 35776,
+      "sha256": "4985d0458e10fe82a6f759ebde091a49f564bf2df355ed1beca10b416b0f2079"
     },
     {
       "path": "en/work/queuehub/index.txt",
-      "bytes": 23008,
-      "sha256": "48e97c9909ccd6fac1209db07374c41eab0f4a29f66006ce834838f43f70ec26"
+      "bytes": 23103,
+      "sha256": "8bb44f0adc7de292927a35676301faed87a71ea10cd1f6061e89d83b22703fb2"
+    },
+    {
+      "path": "en/work/safestart-data-pipeline/__next.$d$locale.$oc$segments.__PAGE__.txt",
+      "bytes": 9174,
+      "sha256": "8ec1c52b94a65f456f27798f691a8124080813173db728c9060ac39d4785347a"
+    },
+    {
+      "path": "en/work/safestart-data-pipeline/__next.$d$locale.txt",
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
+    },
+    {
+      "path": "en/work/safestart-data-pipeline/__next._full.txt",
+      "bytes": 24373,
+      "sha256": "34af7a717a1a6264ec8ce530625ba5b3b0454a19cc556d24d89a091603d264e6"
+    },
+    {
+      "path": "en/work/safestart-data-pipeline/__next._tree.txt",
+      "bytes": 624,
+      "sha256": "b7fb21deeff68313e1f04bb032d80ce5c073a1e17b1a752714561d216b7d6b04"
+    },
+    {
+      "path": "en/work/safestart-data-pipeline/index.html",
+      "bytes": 38179,
+      "sha256": "79691e9de79aeb37f2c59139f4ef87f375ad6ddb6401a3d977acb1143c1fc444"
+    },
+    {
+      "path": "en/work/safestart-data-pipeline/index.txt",
+      "bytes": 24373,
+      "sha256": "34af7a717a1a6264ec8ce530625ba5b3b0454a19cc556d24d89a091603d264e6"
     },
     {
       "path": "en/work/safestart/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6225,
-      "sha256": "5877b32c629a3ce5d4ab8b747ee29c5221569441b466b9b78d2d94c76437e091"
+      "sha256": "92e8eca79b7ef311549bf5a3464b933d4b2796b5cb10e2fb7259a96dedc65800"
     },
     {
       "path": "en/work/safestart/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/work/safestart/__next._full.txt",
-      "bytes": 21345,
-      "sha256": "8f31c55f2665c164d5aabb4b4fa2645a2ab47af8b1e539a7fe65bed4b1c78989"
+      "bytes": 21440,
+      "sha256": "b2217c31893baafa03a05b4df0ce2dcde297bd6214daa4eddb6e2624a97e47c1"
     },
     {
       "path": "en/work/safestart/__next._tree.txt",
       "bytes": 610,
-      "sha256": "3f42240d21a27890903661156ec6beefd2a903288f8eff9087b8086b60b7ab91"
+      "sha256": "7996e215d78b6897934b6a0d7e18b67fcac9c3669f03037be3bcda45b8ad2f71"
     },
     {
       "path": "en/work/safestart/index.html",
-      "bytes": 32519,
-      "sha256": "ba63d142e073266bbe9674f76106613819f12175f98034e71b5e6f3d1f6f9271"
+      "bytes": 32622,
+      "sha256": "1c47bb90eb4f427ba9dec7078ed781b2934f0a051b60ea90790391c788b2d325"
     },
     {
       "path": "en/work/safestart/index.txt",
-      "bytes": 21345,
-      "sha256": "8f31c55f2665c164d5aabb4b4fa2645a2ab47af8b1e539a7fe65bed4b1c78989"
+      "bytes": 21440,
+      "sha256": "b2217c31893baafa03a05b4df0ce2dcde297bd6214daa4eddb6e2624a97e47c1"
     },
     {
       "path": "en/work/uparknow/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 8125,
-      "sha256": "e736421559ba8c487a1ac7789665ff036b1bd286a4f4e7a3cecf7396178f1b6e"
+      "sha256": "fef71892b509c9e03d109405e8b06ca177ee1762c688dbce4891f733866fff33"
     },
     {
       "path": "en/work/uparknow/__next.$d$locale.txt",
-      "bytes": 14949,
-      "sha256": "ed207a8bc6f12766130214fda21ddd18ba70b177aeb194a00fecf6fbdf13ebe6"
+      "bytes": 15044,
+      "sha256": "5b442576a07f17f8f460a496b601e91fb8a626f8b895a5a0dce41a45ca525be6"
     },
     {
       "path": "en/work/uparknow/__next._full.txt",
-      "bytes": 23234,
-      "sha256": "aa727fdab2af0fa9dff2815026e9270f57155e5cc27133b10f83140b4de3c97f"
+      "bytes": 23329,
+      "sha256": "ffafdf50a2abfe082aece98f3093460cf4a8487d8a9d508ba87f16bc86e6c1b0"
     },
     {
       "path": "en/work/uparknow/__next._tree.txt",
       "bytes": 609,
-      "sha256": "b1f8f1a6ee7329e68befc60761926f37d86cee9d2b78fdd14ab19538a8e49960"
+      "sha256": "b66c1e4f34fac7a51bf2f8dd819ea91c448660fd2e605e54fc4aa5cf5a7bdf6c"
     },
     {
       "path": "en/work/uparknow/index.html",
-      "bytes": 36079,
-      "sha256": "9da305fa10e3d90d84a6e83ff9604129ebe07f5c1d1b554a56862584898277bc"
+      "bytes": 36139,
+      "sha256": "7d40193c6546e62f5110d55b9269da76d253af8ec4f35dede989fedbfc90c0e5"
     },
     {
       "path": "en/work/uparknow/index.txt",
-      "bytes": 23234,
-      "sha256": "aa727fdab2af0fa9dff2815026e9270f57155e5cc27133b10f83140b4de3c97f"
+      "bytes": 23329,
+      "sha256": "ffafdf50a2abfe082aece98f3093460cf4a8487d8a9d508ba87f16bc86e6c1b0"
     },
     {
       "path": "generated/documents/haiwei-yu-academic-cv-en.pdf",
@@ -2653,13 +2713,13 @@
     },
     {
       "path": "index.html",
-      "bytes": 114186,
-      "sha256": "4c2cbb36076e2aefc80bdf9b537168313e2714f1b89c1034cb0e20ec8de58183"
+      "bytes": 121212,
+      "sha256": "4d156d6c858751d1b0f2e91f5a9a093223e0423d4e52f2445aee52a962494fbd"
     },
     {
       "path": "index.txt",
-      "bytes": 64701,
-      "sha256": "67e5f4b3bcf57cec735ba42d18bfb7e3d9a1703174f25073916a405c840bff8e"
+      "bytes": 68565,
+      "sha256": "cb7254e6dd9e26bb91dbbc291c8e09847a4db83c41fb5238b32185c98bca7af8"
     },
     {
       "path": "robots.txt",
@@ -2674,1237 +2734,1297 @@
     {
       "path": "version.json",
       "bytes": 138,
-      "sha256": "4615f693989e98a5f9eaf9a53fab33f06ab0c5c3f131b56ee14c99b10be7c006"
+      "sha256": "c138a00d68c27a75014b1bca118248417e14a4c622e372ef39d0dbc305f0619a"
     },
     {
       "path": "zh/__next.$d$locale.$oc$segments.__PAGE__.txt",
-      "bytes": 57077,
-      "sha256": "502e41e0c5a910063d7db2faf41e5c31ccab4812e11a9e53a29bfb1dea62855f"
+      "bytes": 60897,
+      "sha256": "24a7a00ef346327fc56ef0a3749c5c620a7231a5fcd49104515e0c45b26c5709"
     },
     {
       "path": "zh/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/__next._full.txt",
-      "bytes": 63634,
-      "sha256": "39343ab4191cc48d5a19b237e6b26ab02836545b3fae92c0d1131fbf3debdcd9"
+      "bytes": 67454,
+      "sha256": "20d338af616ff5112521f4455c86d794bcd41f993896c1fb6b2213e819c9e051"
     },
     {
       "path": "zh/__next._tree.txt",
       "bytes": 596,
-      "sha256": "30e130b289e9b539077366b25e37466f59185f35871cbe09dd07539278f64853"
+      "sha256": "a2838cd9dd2b9291ec83e487b6120964e9973b3608743b7473feca731d2f4b60"
     },
     {
       "path": "zh/about/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 25013,
-      "sha256": "af8be4e9587045a47a1b659c99f2dad577dfd92fe9ac4284cb85571d8bbe45c4"
+      "sha256": "d0d3f7f242b06e3bbb5bafbea67e461f65e9df4f06909cb6b719d163647bcf69"
     },
     {
       "path": "zh/about/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/about/__next._full.txt",
-      "bytes": 39806,
-      "sha256": "aaf762c7af9ec30af172173e74dbdcbc2272e470c4bb52c6827be9b665c2f6b8"
+      "bytes": 39901,
+      "sha256": "133426eff630270b911d444a79d9136255e41b88bee196858ffe3b20da5f996c"
     },
     {
       "path": "zh/about/__next._tree.txt",
       "bytes": 601,
-      "sha256": "e57ad677bd76a48c9411f5f5c291c8616be42d0e771ba9e30053ae65089c7736"
+      "sha256": "4abc4564d8e17fc4f3f04407f1567b1006894941f0f367a9da6bf874d1d16738"
     },
     {
       "path": "zh/about/index.html",
-      "bytes": 66150,
-      "sha256": "87fb9033f6ce6a971e8741300f8b489dadcf0f0029313c25917890a6972889c2"
+      "bytes": 66210,
+      "sha256": "647150f724932634c96bf4d99583b8916d515ca933b394b6e63f2c7e14598cf5"
     },
     {
       "path": "zh/about/index.txt",
-      "bytes": 39806,
-      "sha256": "aaf762c7af9ec30af172173e74dbdcbc2272e470c4bb52c6827be9b665c2f6b8"
+      "bytes": 39901,
+      "sha256": "133426eff630270b911d444a79d9136255e41b88bee196858ffe3b20da5f996c"
     },
     {
       "path": "zh/contact/__next.$d$locale.$oc$segments.__PAGE__.txt",
-      "bytes": 13844,
-      "sha256": "96a8ccd7f950c4d5f5ced6d24aa8243bff9f04d17e3dd2320000e5f96fcb5e3e"
+      "bytes": 13939,
+      "sha256": "22832f10d57b088871dae4028f6309662de70e98c5b4ab42a958c31942f63c6b"
     },
     {
       "path": "zh/contact/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/contact/__next._full.txt",
-      "bytes": 20532,
-      "sha256": "bf9d691075c0c6a68a487c89445b629eaf45223ff31fd8a8fc5f9d3f3e66268a"
+      "bytes": 20627,
+      "sha256": "e433b33e88f7e6918e946d8a0583bad922754a2327991c648fcd3db05a79c0ea"
     },
     {
       "path": "zh/contact/__next._tree.txt",
       "bytes": 603,
-      "sha256": "da8f185271d1dda52750af3ba46e4192bc7bfe9722e7fad14538b1cdf5649ce2"
+      "sha256": "e2672b99b6a7e109626032b9a637ce6a14ecedaf940913d7f4095c22464e2293"
     },
     {
       "path": "zh/contact/index.html",
-      "bytes": 31209,
-      "sha256": "cf29a78e9daa56f72aed2b66e4a5ec2bc534bd1ee2a30016d6477d67cfdde7ef"
+      "bytes": 31312,
+      "sha256": "d7292dcc1dea952d4a0196ec4f18f283ff349fa19bcf8bb7097563eda041659f"
     },
     {
       "path": "zh/contact/index.txt",
-      "bytes": 20532,
-      "sha256": "bf9d691075c0c6a68a487c89445b629eaf45223ff31fd8a8fc5f9d3f3e66268a"
+      "bytes": 20627,
+      "sha256": "e433b33e88f7e6918e946d8a0583bad922754a2327991c648fcd3db05a79c0ea"
     },
     {
       "path": "zh/credits/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 30850,
-      "sha256": "66f05e27729b4528a2833c7533ff06b5bf108c1c2ea092de0eb2f26ced6c3664"
+      "sha256": "0a110d746a4d87bd541e2d4b15d1b8e783043ebdb8e68498ed49316e5c465bc1"
     },
     {
       "path": "zh/credits/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/credits/__next._full.txt",
-      "bytes": 46051,
-      "sha256": "902a15f77ae6fd1fe8f8dc6d0ea3d8d472cc56f0926af3856290df0d1728c35f"
+      "bytes": 46146,
+      "sha256": "2f0fcb37db36baf78afb1633510ed07cc105995b4f56b2208e496b50cad91898"
     },
     {
       "path": "zh/credits/__next._tree.txt",
       "bytes": 603,
-      "sha256": "cd26746167d858a4ef0055509b7514f4fd052728f65c05d56478aef823e21d4d"
+      "sha256": "4f40ed837f0af9261a0d09bd53f559be37886a3934304f22eceb5d33af42847c"
     },
     {
       "path": "zh/credits/index.html",
-      "bytes": 79187,
-      "sha256": "e5a0d6936e93918a0e790cff59b1e2ed80457d1d56da3f98fed5bdc50bdeab23"
+      "bytes": 79290,
+      "sha256": "6177d3800c1558cebff904b39976c6cacab52419815cde62170edbf5da037dc0"
     },
     {
       "path": "zh/credits/index.txt",
-      "bytes": 46051,
-      "sha256": "902a15f77ae6fd1fe8f8dc6d0ea3d8d472cc56f0926af3856290df0d1728c35f"
+      "bytes": 46146,
+      "sha256": "2f0fcb37db36baf78afb1633510ed07cc105995b4f56b2208e496b50cad91898"
     },
     {
       "path": "zh/cv/__next.$d$locale.$oc$segments.__PAGE__.txt",
-      "bytes": 38900,
-      "sha256": "a851328bd2450d7fb02327300200e45178f6b1aea17b0a89419ccb4570c5fc86"
+      "bytes": 42006,
+      "sha256": "4af4ebb38068e106e4e35800d856d9346220ccc48afe7fd4233222c990fd8e66"
     },
     {
       "path": "zh/cv/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/cv/__next._full.txt",
-      "bytes": 53738,
-      "sha256": "e20134911a3c90168d8ceccd3c0a593fc7673e7f8c29908ad2346e3eba0a7e07"
+      "bytes": 56939,
+      "sha256": "47746fddc34518359a0370498d15c2d887a4a2d994f8639cb5f81cf80f02e6b5"
     },
     {
       "path": "zh/cv/__next._tree.txt",
       "bytes": 598,
-      "sha256": "94ceba87ec0d9c644897cb9bcfe2ec82c9c61d0e87a73cafd0d204fa37134cfd"
+      "sha256": "0c9d31e3bed865f0a90869057d6becda98e8bc2655f4dc857ebad3609a6542d5"
     },
     {
       "path": "zh/cv/index.html",
-      "bytes": 91345,
-      "sha256": "ee0c18ce5430be4ce17159422127de1c891ebe6b404dc56489c598b13fd2dcf8"
+      "bytes": 97182,
+      "sha256": "d3d6a4c4e377ef43b6b0d5946352aead88d08a26308fd32e45470889f15dd5ed"
     },
     {
       "path": "zh/cv/index.txt",
-      "bytes": 53738,
-      "sha256": "e20134911a3c90168d8ceccd3c0a593fc7673e7f8c29908ad2346e3eba0a7e07"
+      "bytes": 56939,
+      "sha256": "47746fddc34518359a0370498d15c2d887a4a2d994f8639cb5f81cf80f02e6b5"
     },
     {
       "path": "zh/explore/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 56519,
-      "sha256": "3bd61b07afea703c9c3247370487c4ac01fec67d047976ee0cd5a21323d75ddd"
+      "sha256": "79b836321b857e10e2cd85498ef94dccc1ca82ad2f316f82129f77cd2b174c6e"
     },
     {
       "path": "zh/explore/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/explore/__next._full.txt",
-      "bytes": 71262,
-      "sha256": "d571a29d01f880d97e6651ebf52a7988b452d12a1a6edb9de266241e23e7ed96"
+      "bytes": 71357,
+      "sha256": "ba66c188739f3999e0fb89259fff5f7f9c03d8b8a813ff151df8a64e287581e1"
     },
     {
       "path": "zh/explore/__next._tree.txt",
       "bytes": 603,
-      "sha256": "607ad5ded2243ee6985b429a32b82733b5f68da103422e0fe8ccec22ddc0f032"
+      "sha256": "400b5e94bab0c9a97e0e2567cd66bebb0945019ac0805aec810b32099d8c76b0"
     },
     {
       "path": "zh/explore/aws-duke-serverless-data-lake-day/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 8240,
-      "sha256": "9c478e3242d2729303e1eaa7ef9c7a74e073a43aefb8c2bd899ff13809f1eaa0"
+      "sha256": "cad77dd2209fcd674212106d0bb785e1b73dc3eff157413360a6a15a965d6233"
     },
     {
       "path": "zh/explore/aws-duke-serverless-data-lake-day/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/explore/aws-duke-serverless-data-lake-day/__next._full.txt",
-      "bytes": 23160,
-      "sha256": "9233b5931601708d5a6c7ecf34b34ed986a9e3518a2b6c12c2c5c12a3466f31a"
+      "bytes": 23255,
+      "sha256": "d317989ad256e745f393fcc52578daf97416f9f9edac149232e2838108c17e38"
     },
     {
       "path": "zh/explore/aws-duke-serverless-data-lake-day/__next._tree.txt",
       "bytes": 637,
-      "sha256": "0eb0051ff5d28e79070aebd2ecbfa9d660b9e1144390a2d52a69233f1dafef4a"
+      "sha256": "7ea7ac3a0ca75c099654f77776db156e96a6c604dca292d3895a79dd617eba1f"
     },
     {
       "path": "zh/explore/aws-duke-serverless-data-lake-day/index.html",
-      "bytes": 36553,
-      "sha256": "96b0ff57b670bcec2d0f7c91fa34fc6b2655c57451d2d70f457360a9634180ad"
+      "bytes": 36699,
+      "sha256": "c2606b6ac81b4ea0530bcad4eb8ffe22aa745de01063e603a0d0ad75f91ac2cc"
     },
     {
       "path": "zh/explore/aws-duke-serverless-data-lake-day/index.txt",
-      "bytes": 23160,
-      "sha256": "9233b5931601708d5a6c7ecf34b34ed986a9e3518a2b6c12c2c5c12a3466f31a"
+      "bytes": 23255,
+      "sha256": "d317989ad256e745f393fcc52578daf97416f9f9edac149232e2838108c17e38"
     },
     {
       "path": "zh/explore/google-durham-visit/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 8122,
-      "sha256": "0c4301c7d0c3528ba77e19af775f3d2ec1d49f6dca8fc376d78dedd1051f2d54"
+      "sha256": "48925594b89e8fb4e1b7adf992e7e0418116b45d986e6933e77ebdf80fa4313d"
     },
     {
       "path": "zh/explore/google-durham-visit/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/explore/google-durham-visit/__next._full.txt",
-      "bytes": 23037,
-      "sha256": "b1705a90776d72617910d482c9dd25ae132280b90c6c08e88fc7c2eed2f3c2c5"
+      "bytes": 23132,
+      "sha256": "232fb577b494721a6717b3abb7067736db5a15610d435be121644c4b32d8c419"
     },
     {
       "path": "zh/explore/google-durham-visit/__next._tree.txt",
       "bytes": 623,
-      "sha256": "e4e08c3c92a1aeb7a59c5a7ded5c4c17c3ae313676a422fb89c9b1f2c8bb23ae"
+      "sha256": "04015a25582190548b9944689e7e03fa72f8717d8e3b7337d7c30f354be3c233"
     },
     {
       "path": "zh/explore/google-durham-visit/index.html",
-      "bytes": 35956,
-      "sha256": "d82f71d52cdef07ed0c6172b51ab6b804cc6638a2c171959b7f8cb6bc9c9f45d"
+      "bytes": 36059,
+      "sha256": "b08f1803e5c479600aa45171ac8771a49aeb5862ab8d9b4409ba7620a3aa5e67"
     },
     {
       "path": "zh/explore/google-durham-visit/index.txt",
-      "bytes": 23037,
-      "sha256": "b1705a90776d72617910d482c9dd25ae132280b90c6c08e88fc7c2eed2f3c2c5"
+      "bytes": 23132,
+      "sha256": "232fb577b494721a6717b3abb7067736db5a15610d435be121644c4b32d8c419"
     },
     {
       "path": "zh/explore/index.html",
-      "bytes": 117458,
-      "sha256": "042767412a6fc1a28bb9a857de0681aa4e930e59e3499c0d0f7b8a60ad03696c"
+      "bytes": 117647,
+      "sha256": "55e6bbf72ffed11e6a3dbfda9a53e8973c5df95eea43dda47e9700d0ca84bfdb"
     },
     {
       "path": "zh/explore/index.txt",
-      "bytes": 71262,
-      "sha256": "d571a29d01f880d97e6651ebf52a7988b452d12a1a6edb9de266241e23e7ed96"
+      "bytes": 71357,
+      "sha256": "ba66c188739f3999e0fb89259fff5f7f9c03d8b8a813ff151df8a64e287581e1"
     },
     {
       "path": "zh/explore/nesime-tatbul-text-to-sql-talk/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 8777,
-      "sha256": "dbfd9f346686565210b2828d77de10304adf6808f688a8615b9f2a85a1881489"
+      "sha256": "d5f0787ef4af3a58161a2772e97b9510fd4821dd3fea6307b810a4fab5bfb538"
     },
     {
       "path": "zh/explore/nesime-tatbul-text-to-sql-talk/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/explore/nesime-tatbul-text-to-sql-talk/__next._full.txt",
-      "bytes": 23663,
-      "sha256": "f06f8fc5b589319a9a61122296505c4483e31ce4a2e64eacf04833781f7e0e37"
+      "bytes": 23758,
+      "sha256": "e86c631b5b60d03a6047b734fea533db7b69e3e5f361bdb8e9a6eda9cdf7ce0a"
     },
     {
       "path": "zh/explore/nesime-tatbul-text-to-sql-talk/__next._tree.txt",
       "bytes": 634,
-      "sha256": "522cea36b9b0612f18c40c02f736b46497b5d2a8bbb65f1ccff200335dd40b7c"
+      "sha256": "d643edd32d6cf0cdff3672eccdc14a5501412348776ec8da2ff4901bf4535088"
     },
     {
       "path": "zh/explore/nesime-tatbul-text-to-sql-talk/index.html",
-      "bytes": 37239,
-      "sha256": "763fa1502043b2b065516f16e0a0dfecee9ece600d2e45ce7364b491b585cfdb"
+      "bytes": 37299,
+      "sha256": "e3cdb5188bd41b80ab98c2bac76291bb1a6333cbd9a9717c6e5a387cfda025d4"
     },
     {
       "path": "zh/explore/nesime-tatbul-text-to-sql-talk/index.txt",
-      "bytes": 23663,
-      "sha256": "f06f8fc5b589319a9a61122296505c4483e31ce4a2e64eacf04833781f7e0e37"
+      "bytes": 23758,
+      "sha256": "e86c631b5b60d03a6047b734fea533db7b69e3e5f361bdb8e9a6eda9cdf7ce0a"
     },
     {
       "path": "zh/explore/starship-engineering-inspiration/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 7229,
-      "sha256": "f3019ff5d2c4d2f82c32458ca0e5c95f50b994938bc93200ea0134eadda8ebd0"
+      "sha256": "5f2406cb890feaf64b24f0703b99a5142ba29a51123ae155831ac1b2f0626e4c"
     },
     {
       "path": "zh/explore/starship-engineering-inspiration/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/explore/starship-engineering-inspiration/__next._full.txt",
-      "bytes": 22157,
-      "sha256": "11f48ab917951749872e4297228b89b49ad40a1120efe93b4353b3758e94ef40"
+      "bytes": 22252,
+      "sha256": "d40bfcd0e878780172175d38e1ce844a28639d5ca762b99a1882d37e1b58ee3c"
     },
     {
       "path": "zh/explore/starship-engineering-inspiration/__next._tree.txt",
       "bytes": 636,
-      "sha256": "70296201797a98c78bf7fa92e60c3634a45affa8b991afe1186870cb8f63fd37"
+      "sha256": "aeb1dd35ce2499e41aca0cc3ec5ac2d538f1e85bca8759fc0bdf3c65da560281"
     },
     {
       "path": "zh/explore/starship-engineering-inspiration/index.html",
-      "bytes": 34270,
-      "sha256": "1bd3cb92cf13e06d9c6efbca7228c9795cbe70bacc9957de1378b65b69d31c65"
+      "bytes": 34330,
+      "sha256": "c9c01033e528b57044699890ca1152fe70157c95b85745498cb5d22ebc2e397d"
     },
     {
       "path": "zh/explore/starship-engineering-inspiration/index.txt",
-      "bytes": 22157,
-      "sha256": "11f48ab917951749872e4297228b89b49ad40a1120efe93b4353b3758e94ef40"
+      "bytes": 22252,
+      "sha256": "d40bfcd0e878780172175d38e1ce844a28639d5ca762b99a1882d37e1b58ee3c"
     },
     {
       "path": "zh/explore/triangle-ai-hackathon-2026/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 7767,
-      "sha256": "bbd8180a9bf5a36114309f57d8dc53fc18504fdcbd1d36af5bcd52c1a029bbee"
+      "sha256": "f68003220faeb5aeeca4987fb9ed3cee1887ab0ebb14d6846b83346f855a1a6c"
     },
     {
       "path": "zh/explore/triangle-ai-hackathon-2026/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/explore/triangle-ai-hackathon-2026/__next._full.txt",
-      "bytes": 22689,
-      "sha256": "e843974db9e7dc7253f90d6965ae1ef237a6378aaf37022ecab2e71448ef089f"
+      "bytes": 22784,
+      "sha256": "985cf1c318d4a734845327ef363c755d803fb68d7be18b170460f13c78f2fb5d"
     },
     {
       "path": "zh/explore/triangle-ai-hackathon-2026/__next._tree.txt",
       "bytes": 630,
-      "sha256": "cef0e93bb3774fa76da1b8a656f1975db45907c9129f920893d8a3752cc92e3c"
+      "sha256": "b47f65f68f297e453e7e0f5d717fb42b0b31d799a1af66ed586808951902f942"
     },
     {
       "path": "zh/explore/triangle-ai-hackathon-2026/index.html",
-      "bytes": 35753,
-      "sha256": "cc944c68ccac00732e712cf3a7c68ca023c17e335686f8d1e7539ff5c0e9d960"
+      "bytes": 35813,
+      "sha256": "79f8a5b3c4b76b53ee77f4025c344f06862ff22e4d38f9edf05955bf0ddaaef5"
     },
     {
       "path": "zh/explore/triangle-ai-hackathon-2026/index.txt",
-      "bytes": 22689,
-      "sha256": "e843974db9e7dc7253f90d6965ae1ef237a6378aaf37022ecab2e71448ef089f"
+      "bytes": 22784,
+      "sha256": "985cf1c318d4a734845327ef363c755d803fb68d7be18b170460f13c78f2fb5d"
     },
     {
       "path": "zh/index.html",
-      "bytes": 112504,
-      "sha256": "7b726a2325ec286587f880768ec643bad30c00437541a56c5f3d47f9541f95a1"
+      "bytes": 119442,
+      "sha256": "a06ab442354fbee51e40c00e161200b15a957173acb510a07d8d30abffbdf913"
     },
     {
       "path": "zh/index.txt",
-      "bytes": 63634,
-      "sha256": "39343ab4191cc48d5a19b237e6b26ab02836545b3fae92c0d1131fbf3debdcd9"
+      "bytes": 67454,
+      "sha256": "20d338af616ff5112521f4455c86d794bcd41f993896c1fb6b2213e819c9e051"
     },
     {
       "path": "zh/learning/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 20082,
-      "sha256": "70a0b636fa34b92f6db2c446a2a9ce548e557e88b2dea22020e05ae05daad5f6"
+      "sha256": "360cea4ce5641a745df3db5529aeebfce0c90caeacb92231ce5bf592f391ac4c"
     },
     {
       "path": "zh/learning/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/learning/__next._full.txt",
-      "bytes": 34946,
-      "sha256": "74ec6d86071ad508228fbeb3c737f9e607ca00762ce7cc21a610aa328fce189d"
+      "bytes": 35041,
+      "sha256": "8dcb70dc578d42bd6bb4bdcf8ab217e353bb22e245c9c11ad0b59f9c0ee9d267"
     },
     {
       "path": "zh/learning/__next._tree.txt",
       "bytes": 604,
-      "sha256": "1a979385f8fb6eb120724a56aab30327a5050a8f5661c4b9a813e60430751470"
+      "sha256": "de96717b129f5ceb304096cdb3d8b85b55b271cf30934ca130b367ac7458d853"
     },
     {
       "path": "zh/learning/duke-advanced-web-development/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6201,
-      "sha256": "b81454cb4ead12ae64e0ddd26d06a916ec2bcb5f8070853fb61a3516a8e06284"
+      "sha256": "5db9b26c0daab259014b90b2df3e3206855a79ea0f70208091415e19a25f5da4"
     },
     {
       "path": "zh/learning/duke-advanced-web-development/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/learning/duke-advanced-web-development/__next._full.txt",
-      "bytes": 21122,
-      "sha256": "892dc3cc72516db0bed20c2e181ec466a562e603cab5338c2fa521e4241051b2"
+      "bytes": 21217,
+      "sha256": "22a0a83a4332f276dd651c129035d085294c77e65a4211c429377b2e9ba9dc0a"
     },
     {
       "path": "zh/learning/duke-advanced-web-development/__next._tree.txt",
       "bytes": 634,
-      "sha256": "94c7a8759b932c90f08c454550433f3d3f653d2ce16c71bd6251b6b274aeba64"
+      "sha256": "36ee49d397a181db36c22217c4f5a37938e7bf8fc03ceefc1d00a2b518dc46bd"
     },
     {
       "path": "zh/learning/duke-advanced-web-development/index.html",
-      "bytes": 32403,
-      "sha256": "74a435d7b4f3c37125efbf9f433bc4f202bdb73787335bfbbb54e9d099227e66"
+      "bytes": 32506,
+      "sha256": "1e5b7acb4f386e019c3ff1be55c457fdf84c07d9b04504b2788f379b38b7065a"
     },
     {
       "path": "zh/learning/duke-advanced-web-development/index.txt",
-      "bytes": 21122,
-      "sha256": "892dc3cc72516db0bed20c2e181ec466a562e603cab5338c2fa521e4241051b2"
+      "bytes": 21217,
+      "sha256": "22a0a83a4332f276dd651c129035d085294c77e65a4211c429377b2e9ba9dc0a"
     },
     {
       "path": "zh/learning/duke-ai-product-management/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6244,
-      "sha256": "ebc5fa6ca98d92fad131852d5532f30b4361561e2ddbda35ba1dd7cea167e98a"
+      "sha256": "7a1116bc377debeaeec3632f3aa667c0139bab664fd82df15a428ba492f2f93d"
     },
     {
       "path": "zh/learning/duke-ai-product-management/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/learning/duke-ai-product-management/__next._full.txt",
-      "bytes": 21162,
-      "sha256": "e01a544f8beb40cae165e11206e0a260ef56ffa1801ea5ab68b3077c0f1be98a"
+      "bytes": 21257,
+      "sha256": "4c158a056590e9c1319577ab50b722689a4eb6fc373b427b1c83ef0e26dd65a7"
     },
     {
       "path": "zh/learning/duke-ai-product-management/__next._tree.txt",
       "bytes": 631,
-      "sha256": "ed9762bb776794ec4981fabb45539543524f5622d99b0f73a3057d7afc149ebf"
+      "sha256": "f74cea5e657f8896778989125c96a9bd4caffc7d23361465e47deefce5ac0e66"
     },
     {
       "path": "zh/learning/duke-ai-product-management/index.html",
-      "bytes": 32529,
-      "sha256": "cee1b834a85fbe495d9a50ca9fcbc6b37a142ace0a1b8eaf657f32f115e8c164"
+      "bytes": 32632,
+      "sha256": "8d9343f2c718836056793cc46983512442ad46a9171d804d1da5921ac15d2445"
     },
     {
       "path": "zh/learning/duke-ai-product-management/index.txt",
-      "bytes": 21162,
-      "sha256": "e01a544f8beb40cae165e11206e0a260ef56ffa1801ea5ab68b3077c0f1be98a"
+      "bytes": 21257,
+      "sha256": "4c158a056590e9c1319577ab50b722689a4eb6fc373b427b1c83ef0e26dd65a7"
     },
     {
       "path": "zh/learning/duke-ids-706/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6253,
-      "sha256": "9993ef88623ffe6aba86da5b0642dbeacda64e67c560c24282bb0ca7d4da4446"
+      "sha256": "61d24cfa2d3d5415a0771dbe8605f5d90eb1087022622fb6c952b0f49293ba90"
     },
     {
       "path": "zh/learning/duke-ids-706/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/learning/duke-ids-706/__next._full.txt",
-      "bytes": 21157,
-      "sha256": "0b24f8555e0dbd8c642175514f1fd0f83709278c072db99c97d3ce744fa2e8dc"
+      "bytes": 21252,
+      "sha256": "3a3b974fdf0bfa759348da34c11dfd03bc77f001100ea287ad96497b0e7092d2"
     },
     {
       "path": "zh/learning/duke-ids-706/__next._tree.txt",
       "bytes": 617,
-      "sha256": "5be85f7e1a58887aca6d70d1c96f49150f1fc37af77a933f9190085660573494"
+      "sha256": "bfd2ec4884bf88b20d4934aaaf0a678c87434069ee87712157b687968b9678d8"
     },
     {
       "path": "zh/learning/duke-ids-706/index.html",
-      "bytes": 32533,
-      "sha256": "dc28c9700a81e0d7f6bb176381eba1ffb4fb80e5543c3395ff4700303fc085de"
+      "bytes": 32593,
+      "sha256": "360a9855e19cbc3fa38cabb1e1435dd8074f194f3149d8fca36c55c97324ad2e"
     },
     {
       "path": "zh/learning/duke-ids-706/index.txt",
-      "bytes": 21157,
-      "sha256": "0b24f8555e0dbd8c642175514f1fd0f83709278c072db99c97d3ce744fa2e8dc"
+      "bytes": 21252,
+      "sha256": "3a3b974fdf0bfa759348da34c11dfd03bc77f001100ea287ad96497b0e7092d2"
     },
     {
       "path": "zh/learning/duke-systems-with-danyang-zhuo/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6534,
-      "sha256": "f2438d945e19cdf6a9f3ebe1820292c611b73698d125f4cbd77505b2535b44d3"
+      "sha256": "d9747cbc8c196f20be678288ff503f046cbb01950a118ff2146c67617daba06c"
     },
     {
       "path": "zh/learning/duke-systems-with-danyang-zhuo/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/learning/duke-systems-with-danyang-zhuo/__next._full.txt",
-      "bytes": 21456,
-      "sha256": "8fd6c6646b25fee73d004c228a469c9d62a5e9c93abe15f78d084a30a510f011"
+      "bytes": 21551,
+      "sha256": "221f7ebb0fff92b91b3c65a39a5f00ad72a5ee6bccf92a570152b7ad8a2dbf9b"
     },
     {
       "path": "zh/learning/duke-systems-with-danyang-zhuo/__next._tree.txt",
       "bytes": 635,
-      "sha256": "7d7d4ba8107c729373051cb2a14afd1c2c82bc5314931f8dd299d8146fdf6550"
+      "sha256": "6d98bb1c82a2c2d668a8c19f6bf3d5ff89a6dff90f3658738fa5385e5dd53ff5"
     },
     {
       "path": "zh/learning/duke-systems-with-danyang-zhuo/index.html",
-      "bytes": 33021,
-      "sha256": "1381a8a72f05e242ae0e8aa0dfb6eadb940abab9832d8b73885f2263a216b454"
+      "bytes": 33167,
+      "sha256": "ca8a0cd6c480361c0330d642f327e7a0d4ae6691dd91c3b354b08f318082559d"
     },
     {
       "path": "zh/learning/duke-systems-with-danyang-zhuo/index.txt",
-      "bytes": 21456,
-      "sha256": "8fd6c6646b25fee73d004c228a469c9d62a5e9c93abe15f78d084a30a510f011"
+      "bytes": 21551,
+      "sha256": "221f7ebb0fff92b91b3c65a39a5f00ad72a5ee6bccf92a570152b7ad8a2dbf9b"
     },
     {
       "path": "zh/learning/google-durham-visit/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 8361,
-      "sha256": "b5c3569725b411ae4a930a2e4eb94cc1ac9bf0519c9af926f387cf7cde0239d4"
+      "sha256": "dc713c4bb093d0f88e58297d331021420ddaf7b870f7c45613ff18fe32d46670"
     },
     {
       "path": "zh/learning/google-durham-visit/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/learning/google-durham-visit/__next._full.txt",
-      "bytes": 23268,
-      "sha256": "f6398795dd215901e1a0b1a470f66a8f48b73a0fe6ffc641807348fbd147efe9"
+      "bytes": 23363,
+      "sha256": "947373338d12132db7e66805746b73a29a582c4c52066edb066afac1262839e4"
     },
     {
       "path": "zh/learning/google-durham-visit/__next._tree.txt",
       "bytes": 624,
-      "sha256": "86d8bec68ed51fcd82acbb206323df8f7e4c368133ce0e931147aae8adcb42da"
+      "sha256": "a336cd0f512d47642d41facd19a3bd5e4b9404cd3f6e3168650f1c67bfb4661f"
     },
     {
       "path": "zh/learning/google-durham-visit/index.html",
-      "bytes": 36398,
-      "sha256": "da7a083fe9efe15e0ae42477ddbd68d239ca7acae56058ef012975d636c4ff64"
+      "bytes": 36501,
+      "sha256": "8a68e5dbfb11ff13023d4d37f2d114a383997c90cd637c9e888555c921c0f231"
     },
     {
       "path": "zh/learning/google-durham-visit/index.txt",
-      "bytes": 23268,
-      "sha256": "f6398795dd215901e1a0b1a470f66a8f48b73a0fe6ffc641807348fbd147efe9"
+      "bytes": 23363,
+      "sha256": "947373338d12132db7e66805746b73a29a582c4c52066edb066afac1262839e4"
     },
     {
       "path": "zh/learning/index.html",
-      "bytes": 54318,
-      "sha256": "adcdec6a339aaa514a03fb464ac3b707ee1fe4b52a77a8c293798daa064b21c9"
+      "bytes": 54464,
+      "sha256": "8548c8df44eaf4b2da5cbb819a625184608c77ef60457652dd2f4aae6f860dfc"
     },
     {
       "path": "zh/learning/index.txt",
-      "bytes": 34946,
-      "sha256": "74ec6d86071ad508228fbeb3c737f9e607ca00762ce7cc21a610aa328fce189d"
+      "bytes": 35041,
+      "sha256": "8dcb70dc578d42bd6bb4bdcf8ab217e353bb22e245c9c11ad0b59f9c0ee9d267"
     },
     {
       "path": "zh/learning/nesime-tatbul-text-to-sql-talk/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 9017,
-      "sha256": "d5e20274185a4ac46d6a374f6e9ddb167a6cafc8295541c0711504e5ac2c810b"
+      "sha256": "cd3e9adc0d623f5c1296f30ade0e9dec4b727e733f8abaef38bb29125e2485be"
     },
     {
       "path": "zh/learning/nesime-tatbul-text-to-sql-talk/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/learning/nesime-tatbul-text-to-sql-talk/__next._full.txt",
-      "bytes": 23915,
-      "sha256": "80087ad29731ff799d0e8b59468020409332f8fc9b29ecd4b0c98094219df813"
+      "bytes": 24010,
+      "sha256": "60a0152ae70cac5ee3296f07387dd585a07794420ffa22d72156d902a419a19e"
     },
     {
       "path": "zh/learning/nesime-tatbul-text-to-sql-talk/__next._tree.txt",
       "bytes": 635,
-      "sha256": "ac512bbd7a3437760cbc30b0de55a500d1a0cd184684c8800dab53e9b6ddf486"
+      "sha256": "092ae97bab10ac488eec7698af65c40b18ede844177c9cc0ab2b144385589443"
     },
     {
       "path": "zh/learning/nesime-tatbul-text-to-sql-talk/index.html",
-      "bytes": 37759,
-      "sha256": "e3eeb7d615c1b38d9f87d6778cec4b6c1758db013f867a60b683363d67da3c65"
+      "bytes": 37776,
+      "sha256": "bc0eb44afec16c9f2534fc90a86c0127b5b2ea9a25fe143bdc8b8142a65e99a9"
     },
     {
       "path": "zh/learning/nesime-tatbul-text-to-sql-talk/index.txt",
-      "bytes": 23915,
-      "sha256": "80087ad29731ff799d0e8b59468020409332f8fc9b29ecd4b0c98094219df813"
+      "bytes": 24010,
+      "sha256": "60a0152ae70cac5ee3296f07387dd585a07794420ffa22d72156d902a419a19e"
     },
     {
       "path": "zh/learning/starship-engineering-inspiration/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 7471,
-      "sha256": "3c4cba544d7a07281738deba68c51584bcb071213b9068215e43c8645e1168bd"
+      "sha256": "9c2a4f3d20a4fa042cbdc6219d80b54e97ab578e20b7c2110db2fc41220de7bd"
     },
     {
       "path": "zh/learning/starship-engineering-inspiration/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/learning/starship-engineering-inspiration/__next._full.txt",
-      "bytes": 22401,
-      "sha256": "9e17e03086337460bffcb5a27b68a52bb9389351831086641f9adbca210f395f"
+      "bytes": 22496,
+      "sha256": "5884ce4091596d566df0abc615030bd6732d2c09f0e7dd89d890dce5ebdd12ba"
     },
     {
       "path": "zh/learning/starship-engineering-inspiration/__next._tree.txt",
       "bytes": 637,
-      "sha256": "33c1e97dbecac678ebb58bdb7f191404b2655c3d9fe63584280f9137d94cd5fa"
+      "sha256": "0f1bd3d7ffe7ff6d88b71bd172800c27561d0ae4824b9fe440786660f9f2afde"
     },
     {
       "path": "zh/learning/starship-engineering-inspiration/index.html",
-      "bytes": 34738,
-      "sha256": "c3e73be1d60dede9284597ffb4cb841b1acadc341342cd8d14889d36bbe23e89"
+      "bytes": 34798,
+      "sha256": "d9c899b1a1c090c854b180aad13568033ff3f8a78e78b2d05dd961ad298c3009"
     },
     {
       "path": "zh/learning/starship-engineering-inspiration/index.txt",
-      "bytes": 22401,
-      "sha256": "9e17e03086337460bffcb5a27b68a52bb9389351831086641f9adbca210f395f"
+      "bytes": 22496,
+      "sha256": "5884ce4091596d566df0abc615030bd6732d2c09f0e7dd89d890dce5ebdd12ba"
     },
     {
       "path": "zh/learning/utah-cs-2420/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5884,
-      "sha256": "8bc7b98592f6079da0440eb1937fa9d4d09e8f9e17a1186c44feab88112e049d"
+      "sha256": "9a7e5128948556b284e8bf968c7eb2b76bb062991490bffbf14491222e8988e4"
     },
     {
       "path": "zh/learning/utah-cs-2420/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/learning/utah-cs-2420/__next._full.txt",
-      "bytes": 20788,
-      "sha256": "5475c93f1ee8f4690981d8e576a1201f7123368cb860e7544e58e99d7cfc3683"
+      "bytes": 20883,
+      "sha256": "72116e6f698a31de1a3b0b8d2620050bd42956dc3e8575a50982726a8034b9ba"
     },
     {
       "path": "zh/learning/utah-cs-2420/__next._tree.txt",
       "bytes": 617,
-      "sha256": "4da3daabf2cb355d9b6bf82b91c9cbebee570331488625f3215fd62e8f9f6d77"
+      "sha256": "63470370d3ed78c690ad903bfc4d72178b1ad66f5ab09a83460dbdb095a207cc"
     },
     {
       "path": "zh/learning/utah-cs-2420/index.html",
-      "bytes": 31788,
-      "sha256": "cbb046ef25c38ff87d667460584edf4ec8ae2f05398f70586ac952116f88071d"
+      "bytes": 31934,
+      "sha256": "3586ae8765db8c339ca8ccfb3c9e209d35b3cde2a04bb969b9384d50e3e5382b"
     },
     {
       "path": "zh/learning/utah-cs-2420/index.txt",
-      "bytes": 20788,
-      "sha256": "5475c93f1ee8f4690981d8e576a1201f7123368cb860e7544e58e99d7cfc3683"
+      "bytes": 20883,
+      "sha256": "72116e6f698a31de1a3b0b8d2620050bd42956dc3e8575a50982726a8034b9ba"
     },
     {
       "path": "zh/learning/utah-cs-3540/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6408,
-      "sha256": "1d318a3138e726fa91e5bf9108828248ce0331b294ed7be1a3e4ae2dfd634679"
+      "sha256": "1d190cce914a87299c0d8e812a8fae2125a20982e70c4c6c248bb355b0d741db"
     },
     {
       "path": "zh/learning/utah-cs-3540/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/learning/utah-cs-3540/__next._full.txt",
-      "bytes": 21312,
-      "sha256": "3042d6e820c71ca2d8f7fc60c1a361d2c98ef63e374cee1262449e1764433cac"
+      "bytes": 21407,
+      "sha256": "f32375c75e5687054c1adc2c9e45ef7059c03f765930ae5bc0f154e090ce1041"
     },
     {
       "path": "zh/learning/utah-cs-3540/__next._tree.txt",
       "bytes": 617,
-      "sha256": "98211e64d6e70d04bf14514f51dde2ab8213e05faf2fc5d83e6ace5f4e9a42d8"
+      "sha256": "b51e75801c88260718d3f9fb91a251e1c894e8ce289fcf5d8b810642b993009a"
     },
     {
       "path": "zh/learning/utah-cs-3540/index.html",
-      "bytes": 32824,
-      "sha256": "5f4c34125c152947fbd9c01e343b098fd66349c419f381ca4791d412267218d4"
+      "bytes": 32927,
+      "sha256": "2976fee19bf43d671726eea0c55e67a105f18da16af0bc8f2651173f8b048566"
     },
     {
       "path": "zh/learning/utah-cs-3540/index.txt",
-      "bytes": 21312,
-      "sha256": "3042d6e820c71ca2d8f7fc60c1a361d2c98ef63e374cee1262449e1764433cac"
+      "bytes": 21407,
+      "sha256": "f32375c75e5687054c1adc2c9e45ef7059c03f765930ae5bc0f154e090ce1041"
     },
     {
       "path": "zh/learning/utah-cs-4400/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5464,
-      "sha256": "02400f1185e4411898d150faea7773617f9a7e67c2a2686210a877970f092fb6"
+      "sha256": "2954ea35ccb7218ed907561bff5d90881de46c21284ed9315d03e8a34934f2b4"
     },
     {
       "path": "zh/learning/utah-cs-4400/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/learning/utah-cs-4400/__next._full.txt",
-      "bytes": 20368,
-      "sha256": "9a77c59f19883e84b9cffcbd0b10f6737c3b18a163d837374e81ad75501b608e"
+      "bytes": 20463,
+      "sha256": "c2eea4af7709380c602b141b6c7a713bd1dc910e45d4e1335e874a429233470d"
     },
     {
       "path": "zh/learning/utah-cs-4400/__next._tree.txt",
       "bytes": 617,
-      "sha256": "6f5d1f93f20749fb1f8ea8310f8046f803ccf7a3edb3bba6942c32dfd20a06e6"
+      "sha256": "2621c2741e5872013b1eb4043d312d811eff7cc8e70980da77d3d68e0a06a8a3"
     },
     {
       "path": "zh/learning/utah-cs-4400/index.html",
-      "bytes": 30991,
-      "sha256": "d6cc3b51eef89614715e8f5dbcdddfe1b43828671d796baf4023a4a9a0f3749f"
+      "bytes": 31137,
+      "sha256": "b0772d206b89c00ab955aa50da4061c8927ccef9192c52960a7c55967cdc5f49"
     },
     {
       "path": "zh/learning/utah-cs-4400/index.txt",
-      "bytes": 20368,
-      "sha256": "9a77c59f19883e84b9cffcbd0b10f6737c3b18a163d837374e81ad75501b608e"
+      "bytes": 20463,
+      "sha256": "c2eea4af7709380c602b141b6c7a713bd1dc910e45d4e1335e874a429233470d"
     },
     {
       "path": "zh/learning/utah-cs-5530/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5494,
-      "sha256": "e4ffd6f18304c01c1e8a98ae858882267f95a9c8ccc1af4cb57b42a33a24887d"
+      "sha256": "b321645c106edb766db0bb2177bb2b2ea1e9fa2e8df0cb6280d31254dd35d460"
     },
     {
       "path": "zh/learning/utah-cs-5530/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/learning/utah-cs-5530/__next._full.txt",
-      "bytes": 20398,
-      "sha256": "5f54f505d49db9ec482fd0360fae9c5c3ab3e272e6ffd25d18da800032ddc239"
+      "bytes": 20493,
+      "sha256": "61275a1feb940bdfaf77723e072b5a7232245e5cc5a3fb9248ffeaebd5ece6d3"
     },
     {
       "path": "zh/learning/utah-cs-5530/__next._tree.txt",
       "bytes": 617,
-      "sha256": "70b00508cc5d38fdfd50a0152b36674fea241fd1ef367ba16845c1b48b352fbd"
+      "sha256": "8afa9de435d9769eaa7f20cb6f55a6f8d95a6cab5cf0b5e8e102c6609c252ae2"
     },
     {
       "path": "zh/learning/utah-cs-5530/index.html",
-      "bytes": 31051,
-      "sha256": "14155d80dd4ead468eb0294a33e6840349f9eed2673da49240bd93431c299b78"
+      "bytes": 31154,
+      "sha256": "49805a85370b46ab0fad2fc2f6721c83b7b0a9920a0d11a9b91ef11e33f3dc3c"
     },
     {
       "path": "zh/learning/utah-cs-5530/index.txt",
-      "bytes": 20398,
-      "sha256": "5f54f505d49db9ec482fd0360fae9c5c3ab3e272e6ffd25d18da800032ddc239"
+      "bytes": 20493,
+      "sha256": "61275a1feb940bdfaf77723e072b5a7232245e5cc5a3fb9248ffeaebd5ece6d3"
     },
     {
       "path": "zh/learning/utah-writing-critical-thinking/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6000,
-      "sha256": "79405b44f1384295d0b57ac55d1abd4fa45e1e2fd8e2bd9587f1b2d3b742a988"
+      "sha256": "4a6c7825947dbbe6d9fe2d0dad742d3b47d9108cdf0b4bad62307420dcbd832b"
     },
     {
       "path": "zh/learning/utah-writing-critical-thinking/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/learning/utah-writing-critical-thinking/__next._full.txt",
-      "bytes": 20922,
-      "sha256": "ec934e6a487fcd9bd1ff3c60f6779fae1ee653753c83c940ec1fb7f41d85e981"
+      "bytes": 21017,
+      "sha256": "ab8d63d7e84ffa5570c7b16366786bbac3c7828a99d4a54095cba63cdcb3773c"
     },
     {
       "path": "zh/learning/utah-writing-critical-thinking/__next._tree.txt",
       "bytes": 635,
-      "sha256": "e353b73e5ddb5c475e84cc33d77aa10b9aef4de38925964859a5e315dd6d0470"
+      "sha256": "00f925f4a9147980cbe7fb0c614b67a07273cbfb0c3e691b62166247cb7346b9"
     },
     {
       "path": "zh/learning/utah-writing-critical-thinking/index.html",
-      "bytes": 32003,
-      "sha256": "1b94c246a76fb141796dd13131f59c8adc295fbad4fc43fc278b93ec72e5d225"
+      "bytes": 32106,
+      "sha256": "3492f7c101018ed9152f02539b7931c7b3d70fefbdb69d60521b3d0648e2869b"
     },
     {
       "path": "zh/learning/utah-writing-critical-thinking/index.txt",
-      "bytes": 20922,
-      "sha256": "ec934e6a487fcd9bd1ff3c60f6779fae1ee653753c83c940ec1fb7f41d85e981"
+      "bytes": 21017,
+      "sha256": "ab8d63d7e84ffa5570c7b16366786bbac3c7828a99d4a54095cba63cdcb3773c"
     },
     {
       "path": "zh/life/__next.$d$locale.$oc$segments.__PAGE__.txt",
-      "bytes": 32989,
-      "sha256": "0d9e87067baa04d12e3984e0dc3903d6345ec5d8d441abfc2f4a1e332869382b"
+      "bytes": 33084,
+      "sha256": "c85d772b7760f92f0c38a5b11e8a37b528109a82d23403cfb9658b2488802692"
     },
     {
       "path": "zh/life/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/life/__next._full.txt",
-      "bytes": 39610,
-      "sha256": "13fa117d59db341e2c3eff39c0795a2263be97903ad6ec6d03013cdfcfb81da4"
+      "bytes": 39773,
+      "sha256": "8254ad57e837eb3bdd3fd920a1a139e9b1a646828dd4b08f15c7d146894792d8"
     },
     {
       "path": "zh/life/__next._tree.txt",
       "bytes": 600,
-      "sha256": "5a45d3ce0603b233b6052bbdfd40ea68d3882ebe515aafe52055335def92fd7f"
+      "sha256": "0a98f70fe240ef87fe1e870bf8d2e0263f6cb4aafb5b88cd2dc3ca5f023c5380"
     },
     {
       "path": "zh/life/index.html",
-      "bytes": 69402,
-      "sha256": "73197591ac10be4aed51ec5618eb04dbefb96f97bfd387964007c0daf7456a0b"
+      "bytes": 69625,
+      "sha256": "7105a891e99254343b5c13f06c69628b65bed489020c5fa6048ab81492b81faa"
     },
     {
       "path": "zh/life/index.txt",
-      "bytes": 39610,
-      "sha256": "13fa117d59db341e2c3eff39c0795a2263be97903ad6ec6d03013cdfcfb81da4"
+      "bytes": 39773,
+      "sha256": "8254ad57e837eb3bdd3fd920a1a139e9b1a646828dd4b08f15c7d146894792d8"
     },
     {
       "path": "zh/publications/iteration-without-elaboration/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6307,
-      "sha256": "2d02707bf657e8bebf599b6f6fe94ccaea55b7b73b9956da543a59b09d7ef410"
+      "sha256": "3164dcbed96c4312ff1dd913643484f1c704072ffdd8072c78a3e943cdcc4d29"
     },
     {
       "path": "zh/publications/iteration-without-elaboration/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/publications/iteration-without-elaboration/__next._full.txt",
-      "bytes": 21232,
-      "sha256": "b0d3d5f11d0bf219c19fb95d0020871a6b9dd9a06acf477b9cf00c067f867b4d"
+      "bytes": 21327,
+      "sha256": "ff0cb6c8b652a91c425f6d529f74033e0dae16b4c0a87a2f64a99052201914da"
     },
     {
       "path": "zh/publications/iteration-without-elaboration/__next._tree.txt",
       "bytes": 638,
-      "sha256": "98f99394dd1cedab16dedc4f6e7298fd80fb3c198454cf04efb74c931a4f72b0"
+      "sha256": "2c9511a160434f6e151a51676458bc60bc7f6c3ded4dde14e876e7cda5ec3b05"
     },
     {
       "path": "zh/publications/iteration-without-elaboration/index.html",
-      "bytes": 32598,
-      "sha256": "0750ee0e5020d59a7ed886d5598e05d70b7e5a2242a6e726aea02b82c829d728"
+      "bytes": 32658,
+      "sha256": "d7b019fb40ce751ddb39c958689156c25cabd4e463c601131d3050e38eb8a58a"
     },
     {
       "path": "zh/publications/iteration-without-elaboration/index.txt",
-      "bytes": 21232,
-      "sha256": "b0d3d5f11d0bf219c19fb95d0020871a6b9dd9a06acf477b9cf00c067f867b4d"
+      "bytes": 21327,
+      "sha256": "ff0cb6c8b652a91c425f6d529f74033e0dae16b4c0a87a2f64a99052201914da"
     },
     {
       "path": "zh/publications/prompt-engineering-charts/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6367,
-      "sha256": "943e85b8bd97a0a00ff319ddf7c97274a8c0668bfaf517a76a16ec0be2f877b4"
+      "sha256": "d7da95a4ba14e79da79eb641953c6556dc439490c5a44c5c63f6824c177b4de5"
     },
     {
       "path": "zh/publications/prompt-engineering-charts/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/publications/prompt-engineering-charts/__next._full.txt",
-      "bytes": 21288,
-      "sha256": "dd560820e40ebce9b3935a54d0cb3c6a89ca9a6d31d6c2d0272e9b28c73708fc"
+      "bytes": 21383,
+      "sha256": "858ae73d58a2fff561b0f2ab00dcc01a26a46d52afe593ccc4776effa0ff9257"
     },
     {
       "path": "zh/publications/prompt-engineering-charts/__next._tree.txt",
       "bytes": 634,
-      "sha256": "21a9ccfe3fe6693a2c33648b9297f4e1ee7366077a976317eb75d4346d1ebacb"
+      "sha256": "819625a0def0427cd90434ca12baa60ffeb73c910fbccf6a0070521d612650d8"
     },
     {
       "path": "zh/publications/prompt-engineering-charts/index.html",
-      "bytes": 32702,
-      "sha256": "adf84f6fa2f7d13761536a9b39b1a551def60ecac816f1a06c69d71f1f14ed56"
+      "bytes": 32805,
+      "sha256": "316d9cff99da975e674226ff567bf7b62e639e4fdfe6062c0ec9bcc4b7e65fc5"
     },
     {
       "path": "zh/publications/prompt-engineering-charts/index.txt",
-      "bytes": 21288,
-      "sha256": "dd560820e40ebce9b3935a54d0cb3c6a89ca9a6d31d6c2d0272e9b28c73708fc"
+      "bytes": 21383,
+      "sha256": "858ae73d58a2fff561b0f2ab00dcc01a26a46d52afe593ccc4776effa0ff9257"
     },
     {
       "path": "zh/publications/reliable-auditable-ehr/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 8585,
-      "sha256": "04907398472c53161b4759193e22fdb86c783af7b6bc59f7db5044825eae7521"
+      "sha256": "d0f4f9c575f2aad0664d8476d9c95c5e353e06cbccdae5c1f349d27a410026b6"
     },
     {
       "path": "zh/publications/reliable-auditable-ehr/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/publications/reliable-auditable-ehr/__next._full.txt",
-      "bytes": 23503,
-      "sha256": "87cbff0949533c988b1fe1f678251dcffa5457176ab28ec711d8717a4bbc4b60"
+      "bytes": 23598,
+      "sha256": "4c732566af80836cbecbe72a7f4d41a383f525d19c67650e7c4fc01709fa56b3"
     },
     {
       "path": "zh/publications/reliable-auditable-ehr/__next._tree.txt",
       "bytes": 631,
-      "sha256": "44da5e609789b78b2afa057afad5db3ca48a9d4a6610cb12ecf343bd4ccf797b"
+      "sha256": "f67f52d60169eafbd00e7777ecc9e1b6a4fcb565272f8dae2c63f06a53d5b5f7"
     },
     {
       "path": "zh/publications/reliable-auditable-ehr/index.html",
-      "bytes": 37246,
-      "sha256": "45e84129332a524f2c07e65e423deb4c29472aaa21f708dc88c283f78ba641dc"
+      "bytes": 37263,
+      "sha256": "1ab92d1ec7fe2727906855e723b84aa538ac8464be554538560a4fa36644175f"
     },
     {
       "path": "zh/publications/reliable-auditable-ehr/index.txt",
-      "bytes": 23503,
-      "sha256": "87cbff0949533c988b1fe1f678251dcffa5457176ab28ec711d8717a4bbc4b60"
+      "bytes": 23598,
+      "sha256": "4c732566af80836cbecbe72a7f4d41a383f525d19c67650e7c4fc01709fa56b3"
     },
     {
       "path": "zh/reflections/__next.$d$locale.$oc$segments.__PAGE__.txt",
-      "bytes": 6994,
-      "sha256": "46ded8e1cea35171e5db738c2a1f4fe4755c5dc522b539099fd12ecde683aefb"
+      "bytes": 7582,
+      "sha256": "b107516b8a0d4525132892e41636532c4b5e63d599d4fce2d5a1e72c74746884"
     },
     {
       "path": "zh/reflections/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/reflections/__next._full.txt",
-      "bytes": 21890,
-      "sha256": "03ba4a09c17840b40a8603304c4ba6f267e72240380cbd9146f12fe5207b693d"
+      "bytes": 22574,
+      "sha256": "e03f36a5da9bdcc986e773d2b05909cb14d95b660f687985f026c46cec3769fb"
     },
     {
       "path": "zh/reflections/__next._tree.txt",
       "bytes": 607,
-      "sha256": "9fe735fd4113d3e5351d3ec3c468c9167a86f32d547b89b0684d41a8b82e1101"
+      "sha256": "9cb80960e6533d19731255a58137ce0340471c6ef96035ad14b675df3afd0fde"
     },
     {
       "path": "zh/reflections/building-beyond-software-in-the-age-of-ai/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6042,
-      "sha256": "d1dbe13e56cb425d8344abfdfa37948a86df1781753fd415d7a8e1209b042fa2"
+      "sha256": "dbd5476442b35dab708c9b51c85ef795b008ebda0dd76da75874a623b02bd310"
     },
     {
       "path": "zh/reflections/building-beyond-software-in-the-age-of-ai/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/reflections/building-beyond-software-in-the-age-of-ai/__next._full.txt",
-      "bytes": 20978,
-      "sha256": "1fdb0f8b71a116f55a60bfd5fe3e98bfa2d80b53f47178ce09e6294fdba90f7a"
+      "bytes": 21073,
+      "sha256": "458f4017b8b4a8b50e35b2963b68f44376946a0d0709cc9f4652d0e2cd5323e8"
     },
     {
       "path": "zh/reflections/building-beyond-software-in-the-age-of-ai/__next._tree.txt",
       "bytes": 649,
-      "sha256": "163badb4ba7bf2acea3c476d00f025a569093e1050961d32429ce3e094dbbcb3"
+      "sha256": "ea045ac747ef95e1a4b2a438270638e8f55f474629b626165b826f221e57c46b"
     },
     {
       "path": "zh/reflections/building-beyond-software-in-the-age-of-ai/index.html",
-      "bytes": 32276,
-      "sha256": "a16a855580cd2446279453f4337c1d1c0e61f2a795a350a6e1b901c9cde7334d"
+      "bytes": 32379,
+      "sha256": "a0586887453c31b969716f470adfca41cc969d6bf246a9bad5e1ff9a31f8cd6d"
     },
     {
       "path": "zh/reflections/building-beyond-software-in-the-age-of-ai/index.txt",
-      "bytes": 20978,
-      "sha256": "1fdb0f8b71a116f55a60bfd5fe3e98bfa2d80b53f47178ce09e6294fdba90f7a"
+      "bytes": 21073,
+      "sha256": "458f4017b8b4a8b50e35b2963b68f44376946a0d0709cc9f4652d0e2cd5323e8"
     },
     {
       "path": "zh/reflections/how-i-think-about-society/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5206,
-      "sha256": "a77fb074404bf51477197883476538221bd9232b53b3ac17dac57b0b7e83bb18"
+      "sha256": "a20785f4540e8a650bac2c43a2b20f7592a7f6648ac8aab5c80698e440ae2ed0"
     },
     {
       "path": "zh/reflections/how-i-think-about-society/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/reflections/how-i-think-about-society/__next._full.txt",
-      "bytes": 20126,
-      "sha256": "406e13ad111cef68abee54d33b65c2bbd4fac10f767eceb6401beba4af247b40"
+      "bytes": 20221,
+      "sha256": "057489097a239ca34a31060e1c2ce7b1126329b004e40630cff6567a47762415"
     },
     {
       "path": "zh/reflections/how-i-think-about-society/__next._tree.txt",
       "bytes": 633,
-      "sha256": "d876b54186ad05d03622556feee75b384562ddce5b1853f230208b04658713e2"
+      "sha256": "c4de9b9e4d3030f9bcb211823a3382b91a33573121b44c38dc67b6b09a51710d"
     },
     {
       "path": "zh/reflections/how-i-think-about-society/index.html",
-      "bytes": 30601,
-      "sha256": "2bee3a6974378123fc8829a03a30df9be2212d9bfd0465f603b6b344ef6902f2"
+      "bytes": 30704,
+      "sha256": "c123b20ff7ac0dd410ddf83f95d595644aaad17a1fd6441e82f49a33dfe38d68"
     },
     {
       "path": "zh/reflections/how-i-think-about-society/index.txt",
-      "bytes": 20126,
-      "sha256": "406e13ad111cef68abee54d33b65c2bbd4fac10f767eceb6401beba4af247b40"
+      "bytes": 20221,
+      "sha256": "057489097a239ca34a31060e1c2ce7b1126329b004e40630cff6567a47762415"
     },
     {
       "path": "zh/reflections/human-value-in-an-automated-world/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5204,
-      "sha256": "c3bec0a8e1801e3c5e90160b0e96c71aaed2fa009237549a7831f165dcafc2a2"
+      "sha256": "693a67fd145c6b291959c5a61266479e0655be6b6a66617b7a76a366206c8529"
     },
     {
       "path": "zh/reflections/human-value-in-an-automated-world/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/reflections/human-value-in-an-automated-world/__next._full.txt",
-      "bytes": 20132,
-      "sha256": "83543c71441b8b3cab7c4844d357efb94c63e2cbc2986fb06d00bbd019f445e2"
+      "bytes": 20227,
+      "sha256": "b828e073a7ca7f631895487d71b2300f3992468fcb4e05ec3b4be7868a6cd0b6"
     },
     {
       "path": "zh/reflections/human-value-in-an-automated-world/__next._tree.txt",
       "bytes": 641,
-      "sha256": "a1186f8d4652f090cd162607a768b703cef824fae841db196b194f9bc057a145"
+      "sha256": "6f98a2c6116e51b7df31e6e97cf3a93009a7d9aea906b5f82930e2b71614bd02"
     },
     {
       "path": "zh/reflections/human-value-in-an-automated-world/index.html",
-      "bytes": 30605,
-      "sha256": "6a734e929f26a2f0adaa8f8ade02ef7c5b26119a5a81f6a4adb407b7c332e713"
+      "bytes": 30708,
+      "sha256": "3ed48119ba06289eb6b96bbd596e47bd3f61cb2afca6d6c4bf8ccaae7a426ebd"
     },
     {
       "path": "zh/reflections/human-value-in-an-automated-world/index.txt",
-      "bytes": 20132,
-      "sha256": "83543c71441b8b3cab7c4844d357efb94c63e2cbc2986fb06d00bbd019f445e2"
+      "bytes": 20227,
+      "sha256": "b828e073a7ca7f631895487d71b2300f3992468fcb4e05ec3b4be7868a6cd0b6"
     },
     {
       "path": "zh/reflections/index.html",
-      "bytes": 33468,
-      "sha256": "aaaca96f1253b0f6664012b66648ed12130917a7d486397004b002dd3091205e"
+      "bytes": 34634,
+      "sha256": "cf0e961adbc538b2f2f56424699efa88bc26b1e0f76ca70fe91e0f3c044d4721"
     },
     {
       "path": "zh/reflections/index.txt",
-      "bytes": 21890,
-      "sha256": "03ba4a09c17840b40a8603304c4ba6f267e72240380cbd9146f12fe5207b693d"
+      "bytes": 22574,
+      "sha256": "e03f36a5da9bdcc986e773d2b05909cb14d95b660f687985f026c46cec3769fb"
     },
     {
       "path": "zh/reflections/the-kind-of-business-i-want-to-build/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5390,
-      "sha256": "058f738e0a029cf4116eea4a6f12746c0d01bacfc1065351055c730dba7968d4"
+      "sha256": "40f4564cdb269f917abc0c98068b72fd05394308b5d6e976ee8e683c910d675a"
     },
     {
       "path": "zh/reflections/the-kind-of-business-i-want-to-build/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/reflections/the-kind-of-business-i-want-to-build/__next._full.txt",
-      "bytes": 20321,
-      "sha256": "bc80ec406bc0df4bdbe3e47e3371ead4c5e81e177c81ec754edd7517dcfa95ac"
+      "bytes": 20416,
+      "sha256": "aad692746feb70770f6bc25627c256740ade84a44d4eeb3911c54d7cfc283547"
     },
     {
       "path": "zh/reflections/the-kind-of-business-i-want-to-build/__next._tree.txt",
       "bytes": 644,
-      "sha256": "1cb9d0a71dd1ab2706ecccc8ef6a4aff8fcca10140d03ca8aa1440f79c9cb467"
+      "sha256": "0c72a616706831a77620519c007c65cd969efcb62f13350dc88311dc900c9d35"
     },
     {
       "path": "zh/reflections/the-kind-of-business-i-want-to-build/index.html",
-      "bytes": 30964,
-      "sha256": "1b00bd33f3829ae3dedabd1297ae3556a85dbd35b44267bd5ed4062a3614b792"
+      "bytes": 31067,
+      "sha256": "ef3652ec42556d7db6f93dcb4323fdafd124ad269dd5682b4ed849f3b93062f2"
     },
     {
       "path": "zh/reflections/the-kind-of-business-i-want-to-build/index.txt",
-      "bytes": 20321,
-      "sha256": "bc80ec406bc0df4bdbe3e47e3371ead4c5e81e177c81ec754edd7517dcfa95ac"
+      "bytes": 20416,
+      "sha256": "aad692746feb70770f6bc25627c256740ade84a44d4eeb3911c54d7cfc283547"
     },
     {
       "path": "zh/reflections/universities-in-the-age-of-ai/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 5415,
-      "sha256": "9f3e1686880655c20da21138e0826cb5b1b34dabe207c2b3cda95049c829bc7a"
+      "sha256": "8c7cf83dd97297239f68aadcf44b238dc2f80b5b3a91d2b65ac1fc39d540088f"
     },
     {
       "path": "zh/reflections/universities-in-the-age-of-ai/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/reflections/universities-in-the-age-of-ai/__next._full.txt",
-      "bytes": 20339,
-      "sha256": "d3a58159ddf17d89fee0b750613f416254b0690ca85a5fa8edb099d87354d924"
+      "bytes": 20434,
+      "sha256": "6be947dcb1df436aa03a4d5fe4bca31fdf9bae20824a45408b27f3a8bd0e5283"
     },
     {
       "path": "zh/reflections/universities-in-the-age-of-ai/__next._tree.txt",
       "bytes": 637,
-      "sha256": "edb1a0011c43487ce9ebff2c1c458b8ae81b4c0ed8af790dd46bd0695deb0916"
+      "sha256": "1470c50e2592794620e75204422dd4b567536ccc95e4975e645993f3c5e82488"
     },
     {
       "path": "zh/reflections/universities-in-the-age-of-ai/index.html",
-      "bytes": 31066,
-      "sha256": "f05dca0ad1be05e14ca064c1df88e0517ca67d1160e5109cbedb9d3e14d33705"
+      "bytes": 31169,
+      "sha256": "1b3f26508ea85f14f3a812bc4aedc5b14efbdeeb5c1f8bb145b089d96c0bb98c"
     },
     {
       "path": "zh/reflections/universities-in-the-age-of-ai/index.txt",
-      "bytes": 20339,
-      "sha256": "d3a58159ddf17d89fee0b750613f416254b0690ca85a5fa8edb099d87354d924"
+      "bytes": 20434,
+      "sha256": "6be947dcb1df436aa03a4d5fe4bca31fdf9bae20824a45408b27f3a8bd0e5283"
+    },
+    {
+      "path": "zh/reflections/what-ai-agents-mean-for-computer-work/__next.$d$locale.$oc$segments.__PAGE__.txt",
+      "bytes": 5948,
+      "sha256": "e464fa60b2733dd49f9abf6f6f36ae7740366f945090cdbc0191fa643fea3a03"
+    },
+    {
+      "path": "zh/reflections/what-ai-agents-mean-for-computer-work/__next.$d$locale.txt",
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
+    },
+    {
+      "path": "zh/reflections/what-ai-agents-mean-for-computer-work/__next._full.txt",
+      "bytes": 20975,
+      "sha256": "c79b3ea04d231f6d2ae6f9cdb6892e22b2ee4c0eb2d93b638227a5777860537a"
+    },
+    {
+      "path": "zh/reflections/what-ai-agents-mean-for-computer-work/__next._tree.txt",
+      "bytes": 645,
+      "sha256": "54685ffb0055506285f72c8b0083d34744f5f74dd655967ba67577d527f3ccdb"
+    },
+    {
+      "path": "zh/reflections/what-ai-agents-mean-for-computer-work/index.html",
+      "bytes": 32273,
+      "sha256": "e07b66fd85f7cd1929392c346e8cbf0e5380e3639a67a58a182d5f35733e9ade"
+    },
+    {
+      "path": "zh/reflections/what-ai-agents-mean-for-computer-work/index.txt",
+      "bytes": 20975,
+      "sha256": "c79b3ea04d231f6d2ae6f9cdb6892e22b2ee4c0eb2d93b638227a5777860537a"
     },
     {
       "path": "zh/research/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 12084,
-      "sha256": "77b3fd2c98be6b6c923d06aa96592637caaf7c48e950aacd709e1ba7fde912c1"
+      "sha256": "788e2092f0510dce15de27d1e16ecc336237022ad6695177e30e595721bd51af"
     },
     {
       "path": "zh/research/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/research/__next._full.txt",
-      "bytes": 26938,
-      "sha256": "b5d4e41d567034fe10bdbaf0b70576011d33bfb98471bf01cdfa951e60dc994d"
+      "bytes": 27033,
+      "sha256": "6bd1d003f0ddcef700e67c6e534f9aabead09b30759d48b79691b940674ca0fa"
     },
     {
       "path": "zh/research/__next._tree.txt",
       "bytes": 604,
-      "sha256": "7d579943f8d8e52229e3dea1a55d84d5c83b32fb6f28997017367aa001f1cdf0"
+      "sha256": "312423b1c89647228788687da102360b8dbd9d40b1552e865d816627cc6ffbef"
     },
     {
       "path": "zh/research/index.html",
-      "bytes": 41979,
-      "sha256": "f62c05c4f81997e12a7f632a494a5e7f29ebecf6e1fbd0ca2c7f0b4f2b2f2b55"
+      "bytes": 42125,
+      "sha256": "d15d8c81e18076d34d65816e869b21659a7559bdc76fe808b42f6d1d355c4743"
     },
     {
       "path": "zh/research/index.txt",
-      "bytes": 26938,
-      "sha256": "b5d4e41d567034fe10bdbaf0b70576011d33bfb98471bf01cdfa951e60dc994d"
+      "bytes": 27033,
+      "sha256": "6bd1d003f0ddcef700e67c6e534f9aabead09b30759d48b79691b940674ca0fa"
     },
     {
       "path": "zh/work/__next.$d$locale.$oc$segments.__PAGE__.txt",
-      "bytes": 16895,
-      "sha256": "839ac81040ef8bed95e786542d7290510ff40c3a04ab07d4cf988e8e0fc3d38f"
+      "bytes": 21871,
+      "sha256": "bfeb19377fb6ca6bb5dfd7f0ce68c16997b36d1cdc9f391cd54aaac137aa23e9"
     },
     {
       "path": "zh/work/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/work/__next._full.txt",
-      "bytes": 31755,
-      "sha256": "52fef3508c50afb37212daaa6407b4cac025a01c92d7994aed7e2263f5eb6414"
+      "bytes": 36826,
+      "sha256": "c332d3ea42af455d5ed6eb32454adcaa440e81ad6eb4c39d58e1a1ecc75a9bb5"
     },
     {
       "path": "zh/work/__next._tree.txt",
       "bytes": 600,
-      "sha256": "1551d7047a56e65ecfbbcfba5eb6ad9bf94d147c208cfe8b78784eb92609ff87"
+      "sha256": "6bfdc9e42a3e19d128d047140fe1870b50b2a2a3ce7f90a1e134fd89ea07112f"
     },
     {
       "path": "zh/work/campusworks/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 7649,
-      "sha256": "bd5ce9a47ead3ac48505ac6b52bf073ae85d660013154c263416cfe426c1bdb2"
+      "sha256": "0b5f3896b51ae0cb16d9ce7fe0a0d5f9d2495dece9cd2dbd700586fed2319a9a"
     },
     {
       "path": "zh/work/campusworks/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/work/campusworks/__next._full.txt",
-      "bytes": 22548,
-      "sha256": "8ada825917061b3418b3e56232c11c47a1f41f9311d068858c60aadd7e95e2dc"
+      "bytes": 22643,
+      "sha256": "45bbb03a0f418bb14d317acd8e7cfc6d6e436022d988bb4659d7934e5fbaeadc"
     },
     {
       "path": "zh/work/campusworks/__next._tree.txt",
       "bytes": 612,
-      "sha256": "07192f34fe93033f3c7edd7470d5508e3959d6afefd7a6fd84c250218373cef4"
+      "sha256": "92e15f82fe9b7cc8f53eb769985039b127653dce286341ea9437349f48bece24"
     },
     {
       "path": "zh/work/campusworks/index.html",
-      "bytes": 34903,
-      "sha256": "10c0bdc157b01c5cd3f6d82377c32f812155b64efdce665680a905fed33bc6c1"
+      "bytes": 35006,
+      "sha256": "ff1e89a8c182733266d5d471eb375b9ccf0c0a2c8df5d0a2ff339f5b3f8bfca1"
     },
     {
       "path": "zh/work/campusworks/index.txt",
-      "bytes": 22548,
-      "sha256": "8ada825917061b3418b3e56232c11c47a1f41f9311d068858c60aadd7e95e2dc"
+      "bytes": 22643,
+      "sha256": "45bbb03a0f418bb14d317acd8e7cfc6d6e436022d988bb4659d7934e5fbaeadc"
     },
     {
       "path": "zh/work/index.html",
-      "bytes": 49002,
-      "sha256": "d771122438d50b4926b63a5a1998c408506a4f533b429b6ffc59f2e2f204cd3a"
+      "bytes": 56912,
+      "sha256": "51e860cb7adf592782ddc52158e93e82902478c0e0c7502aea3a6afde54c5edc"
     },
     {
       "path": "zh/work/index.txt",
-      "bytes": 31755,
-      "sha256": "52fef3508c50afb37212daaa6407b4cac025a01c92d7994aed7e2263f5eb6414"
+      "bytes": 36826,
+      "sha256": "c332d3ea42af455d5ed6eb32454adcaa440e81ad6eb4c39d58e1a1ecc75a9bb5"
     },
     {
       "path": "zh/work/polyglotdra-secbench/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6459,
-      "sha256": "3ea23f1facb2e8b6a28ef5e8bc89909c2cda5347403b16f76ad96bb532bc30fd"
+      "sha256": "2aed0e0dba58655c4dc9c6c0753b87190b7546e58a5509d9b6e2be8acbf27e4b"
     },
     {
       "path": "zh/work/polyglotdra-secbench/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/work/polyglotdra-secbench/__next._full.txt",
-      "bytes": 21367,
-      "sha256": "b919b1fb53326b347ecb3e5e3913d4f989fcabdb6fa33d13b59d0180537de946"
+      "bytes": 21462,
+      "sha256": "ec4cccc8d31e2a2d92d3a3d3b19e605c9c1b1af1bd0477f348bbb009a381edb3"
     },
     {
       "path": "zh/work/polyglotdra-secbench/__next._tree.txt",
       "bytes": 621,
-      "sha256": "c34cc043341f21dd0317bf1a93a70e657f91aeb4c1b25477e5c2cc5123c2a8fc"
+      "sha256": "55e80a96c87baba6fa3f8c44a0b6ca90e5fcfe6c29d5353d68b78837e69d7809"
     },
     {
       "path": "zh/work/polyglotdra-secbench/index.html",
-      "bytes": 32747,
-      "sha256": "6c25ef2087ae5f4c3b98fd585d797eacfaf48e4f92019a661ba34dd93c015492"
+      "bytes": 32807,
+      "sha256": "cc36bb94a240bc0551209198970f36f407373b627f2fd805c099fe535ef2d86e"
     },
     {
       "path": "zh/work/polyglotdra-secbench/index.txt",
-      "bytes": 21367,
-      "sha256": "b919b1fb53326b347ecb3e5e3913d4f989fcabdb6fa33d13b59d0180537de946"
+      "bytes": 21462,
+      "sha256": "ec4cccc8d31e2a2d92d3a3d3b19e605c9c1b1af1bd0477f348bbb009a381edb3"
     },
     {
       "path": "zh/work/queuehub/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 7646,
-      "sha256": "1b0c95951b9ef5b491097837967af7126067d30503ccc1e3e2d5638dd02701ed"
+      "sha256": "c68d2a77b759bb333cc15c4ef3761ae872234b5981faf28deba283015369c7d8"
     },
     {
       "path": "zh/work/queuehub/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/work/queuehub/__next._full.txt",
-      "bytes": 22542,
-      "sha256": "d65188f1384e3e7f152ffb0e33e22ef898d4727ba4b918cc580eedead7b50ded"
+      "bytes": 22637,
+      "sha256": "cad4cb5a21190eb464d1144c751449d018c207530222f5bed07752cf834e7a4c"
     },
     {
       "path": "zh/work/queuehub/__next._tree.txt",
       "bytes": 609,
-      "sha256": "212540ba5bd30caa0fba1d4bee1eb4f225e095f5cdf17fa51ac9b037465de1cd"
+      "sha256": "0c5da39c6f6e1fcf842634b6b57d7b08291e474f249db011d4cc48da7a4172b7"
     },
     {
       "path": "zh/work/queuehub/index.html",
-      "bytes": 34937,
-      "sha256": "97fb4e929b733c3b5485df56109a5a8cbed967bb0901de7fa8968128b160b11e"
+      "bytes": 34997,
+      "sha256": "f6c5601e31968b1ebd9d6cf386084cf8f726985c8e32657e0ebada6f929ec7dc"
     },
     {
       "path": "zh/work/queuehub/index.txt",
-      "bytes": 22542,
-      "sha256": "d65188f1384e3e7f152ffb0e33e22ef898d4727ba4b918cc580eedead7b50ded"
+      "bytes": 22637,
+      "sha256": "cad4cb5a21190eb464d1144c751449d018c207530222f5bed07752cf834e7a4c"
+    },
+    {
+      "path": "zh/work/safestart-data-pipeline/__next.$d$locale.$oc$segments.__PAGE__.txt",
+      "bytes": 8942,
+      "sha256": "d105fc65196cecec501a0b1d7dc0a5ff50c436630c99a66c00a292d0dacf9966"
+    },
+    {
+      "path": "zh/work/safestart-data-pipeline/__next.$d$locale.txt",
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
+    },
+    {
+      "path": "zh/work/safestart-data-pipeline/__next._full.txt",
+      "bytes": 23948,
+      "sha256": "bd2f82798e7a9f3c9e1b5f315d676b238d848c74bfe960e549a4b7174786b312"
+    },
+    {
+      "path": "zh/work/safestart-data-pipeline/__next._tree.txt",
+      "bytes": 624,
+      "sha256": "9128e4ee00b8344d53c7894dc3a7952f73cac53667de2b4b5c3387074b5200ee"
+    },
+    {
+      "path": "zh/work/safestart-data-pipeline/index.html",
+      "bytes": 37494,
+      "sha256": "b4fa390bad8a0c7376be2102c899c4582b392a06422b7ca474854e78c927d159"
+    },
+    {
+      "path": "zh/work/safestart-data-pipeline/index.txt",
+      "bytes": 23948,
+      "sha256": "bd2f82798e7a9f3c9e1b5f315d676b238d848c74bfe960e549a4b7174786b312"
     },
     {
       "path": "zh/work/safestart/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 6103,
-      "sha256": "24537d5744b2f62bc089d205a5f312b19b1dc6d28cdddc8e75b5723927cdd537"
+      "sha256": "bd07e80a7e61748da999954146097ac65c4fe54e81796ccd800e8ab8fdc8640e"
     },
     {
       "path": "zh/work/safestart/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/work/safestart/__next._full.txt",
-      "bytes": 21000,
-      "sha256": "004b4c9863fcadfb83e9167257a8f7fa9f8fad11c6bbb73dd82f290ecb0e79cd"
+      "bytes": 21095,
+      "sha256": "48ee162dcb189631a02958521ed8b89fc2098de704266ada090cbcd6fec799d7"
     },
     {
       "path": "zh/work/safestart/__next._tree.txt",
       "bytes": 610,
-      "sha256": "0449b24303069f3e9757302f44a2d4f5999b4cb1441d79f9dd143c6409986b30"
+      "sha256": "ebc14ccbfdcb8d6cb889c4f433df2525720066b251fcbff2b7ee2d7b95ac9ac9"
     },
     {
       "path": "zh/work/safestart/index.html",
-      "bytes": 31996,
-      "sha256": "0a8057f39832ca6d7b520083dd89d2f12ea770581725704c2c05490fb3079a6a"
+      "bytes": 32099,
+      "sha256": "beb9472d773bd1233c7798fdd9e93d85903b81e5dd686acccb74730a712783f2"
     },
     {
       "path": "zh/work/safestart/index.txt",
-      "bytes": 21000,
-      "sha256": "004b4c9863fcadfb83e9167257a8f7fa9f8fad11c6bbb73dd82f290ecb0e79cd"
+      "bytes": 21095,
+      "sha256": "48ee162dcb189631a02958521ed8b89fc2098de704266ada090cbcd6fec799d7"
     },
     {
       "path": "zh/work/uparknow/__next.$d$locale.$oc$segments.__PAGE__.txt",
       "bytes": 7817,
-      "sha256": "c4a697bcdc023b18c7da2a620fb45f1e63c154ec67c69f82bf0548b17a480f85"
+      "sha256": "8352429417b23451237b9915d761246c5632d45cdf189cb37e7744cf6ae8f627"
     },
     {
       "path": "zh/work/uparknow/__next.$d$locale.txt",
-      "bytes": 14726,
-      "sha256": "5afe741d8e17038bdb9d5c57c340fe5bfee12d9f9c5c7776a93f2c2dfa38f6c4"
+      "bytes": 14821,
+      "sha256": "60224b99fbd06817e305085bf0b3e14c6d892ce077d011dfa7ebfc0dee3e4331"
     },
     {
       "path": "zh/work/uparknow/__next._full.txt",
-      "bytes": 22713,
-      "sha256": "2f634793ceedecd51f135cddfe7c745b4982dbc5e247a341eef6ddcfcb4087c8"
+      "bytes": 22808,
+      "sha256": "dd73879e647b499aae3144924aecf1a5375d42bd9da1c32cbda1c4a6d3fdd665"
     },
     {
       "path": "zh/work/uparknow/__next._tree.txt",
       "bytes": 609,
-      "sha256": "5136e20bbcac2c98ab739a04e05f9666bde59934af7748d83b06ead09d1dd8fd"
+      "sha256": "b15bc1030e66aeb8d6e6669b8351ad5d3660d0f7690f24d4e39c3d48fdd0573f"
     },
     {
       "path": "zh/work/uparknow/index.html",
-      "bytes": 35195,
-      "sha256": "be2ca13e02e57f00166369c05a8402850753fa7a74d41cd8929d7b53f4d87a38"
+      "bytes": 35255,
+      "sha256": "56a5dc90e879298cde29e95e39db447a557a303d58723ff805ca38e5724c0156"
     },
     {
       "path": "zh/work/uparknow/index.txt",
-      "bytes": 22713,
-      "sha256": "2f634793ceedecd51f135cddfe7c745b4982dbc5e247a341eef6ddcfcb4087c8"
+      "bytes": 22808,
+      "sha256": "dd73879e647b499aae3144924aecf1a5375d42bd9da1c32cbda1c4a6d3fdd665"
     }
   ]
 }
