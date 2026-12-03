@@ -1,7 +1,7 @@
-:HL["/_next/static/css/a740199388d42280.css","style"]
+:HL["/_next/static/css/6f1844138a9b7936.css","style"]
 :HL["/_next/static/css/bc7d342cfa291ad9.css","style"]
 :HL["/assets/favicon-desk-v3.svg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"segments","t":"oc","k":"reflections/human-value-in-an-automated-world","s":[]},"h":65600,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":["_not-found","_global-error","sitemap.xml","version.json"]},"h":196656,"c":"$Q2"}]]
-0:{"b":"ldPuTrzLYR084JTEnG-6C","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"wlpDtncR-kc5BNdisSovH","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
