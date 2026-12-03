@@ -1,5 +1,13 @@
 User-agent: Claude-User
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
 User-agent: *
 Disallow: /
+
+Sitemap: https://haiweiyu.com/sitemap.xml

@@ -1,3 +1,495 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://haiweiyu.com/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/work/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/work/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/work/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/work/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/work/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/work/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/work/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/work/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/research/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/research/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/research/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/research/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/research/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/research/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/research/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/research/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/about/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/about/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/about/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/about/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/about/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/about/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/about/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/about/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/cv/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/cv/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/cv/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/cv/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/cv/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/cv/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/cv/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/cv/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/contact/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/contact/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/contact/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/contact/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/contact/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/contact/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/contact/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/contact/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/explore/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/explore/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/explore/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/explore/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/explore/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/explore/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/explore/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/explore/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/credits/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/credits/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/credits/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/credits/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/credits/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/credits/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/credits/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/credits/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/life/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/life/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/life/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/life/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/life/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/life/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/life/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/life/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/learning/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/learning/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/reflections/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/reflections/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/reflections/universities-in-the-age-of-ai/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/universities-in-the-age-of-ai/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/universities-in-the-age-of-ai/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/universities-in-the-age-of-ai/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/reflections/universities-in-the-age-of-ai/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/universities-in-the-age-of-ai/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/universities-in-the-age-of-ai/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/universities-in-the-age-of-ai/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/reflections/human-value-in-an-automated-world/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/human-value-in-an-automated-world/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/human-value-in-an-automated-world/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/human-value-in-an-automated-world/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/reflections/human-value-in-an-automated-world/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/human-value-in-an-automated-world/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/human-value-in-an-automated-world/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/human-value-in-an-automated-world/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/reflections/the-kind-of-business-i-want-to-build/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/the-kind-of-business-i-want-to-build/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/the-kind-of-business-i-want-to-build/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/the-kind-of-business-i-want-to-build/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/reflections/the-kind-of-business-i-want-to-build/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/the-kind-of-business-i-want-to-build/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/the-kind-of-business-i-want-to-build/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/the-kind-of-business-i-want-to-build/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/reflections/how-i-think-about-society/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/how-i-think-about-society/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/how-i-think-about-society/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/how-i-think-about-society/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/reflections/how-i-think-about-society/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/how-i-think-about-society/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/how-i-think-about-society/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/how-i-think-about-society/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/reflections/building-beyond-software-in-the-age-of-ai/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/building-beyond-software-in-the-age-of-ai/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/building-beyond-software-in-the-age-of-ai/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/building-beyond-software-in-the-age-of-ai/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/reflections/building-beyond-software-in-the-age-of-ai/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/building-beyond-software-in-the-age-of-ai/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/building-beyond-software-in-the-age-of-ai/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/building-beyond-software-in-the-age-of-ai/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/reflections/what-ai-agents-mean-for-computer-work/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/what-ai-agents-mean-for-computer-work/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/what-ai-agents-mean-for-computer-work/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/what-ai-agents-mean-for-computer-work/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/reflections/what-ai-agents-mean-for-computer-work/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/what-ai-agents-mean-for-computer-work/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/what-ai-agents-mean-for-computer-work/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/what-ai-agents-mean-for-computer-work/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/reflections/tools-and-the-people-who-use-them/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/tools-and-the-people-who-use-them/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/tools-and-the-people-who-use-them/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/tools-and-the-people-who-use-them/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/reflections/tools-and-the-people-who-use-them/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/tools-and-the-people-who-use-them/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/tools-and-the-people-who-use-them/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/tools-and-the-people-who-use-them/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/reflections/builder-and-seller/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/builder-and-seller/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/builder-and-seller/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/builder-and-seller/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/reflections/builder-and-seller/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/reflections/builder-and-seller/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/reflections/builder-and-seller/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/reflections/builder-and-seller/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/explore/google-durham-visit/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/explore/google-durham-visit/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/explore/google-durham-visit/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/explore/google-durham-visit/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/explore/google-durham-visit/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/explore/google-durham-visit/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/explore/google-durham-visit/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/explore/google-durham-visit/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/explore/nesime-tatbul-text-to-sql-talk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/explore/nesime-tatbul-text-to-sql-talk/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/explore/nesime-tatbul-text-to-sql-talk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/explore/nesime-tatbul-text-to-sql-talk/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/explore/nesime-tatbul-text-to-sql-talk/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/explore/nesime-tatbul-text-to-sql-talk/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/explore/nesime-tatbul-text-to-sql-talk/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/explore/nesime-tatbul-text-to-sql-talk/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/explore/starship-engineering-inspiration/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/explore/starship-engineering-inspiration/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/explore/starship-engineering-inspiration/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/explore/starship-engineering-inspiration/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/explore/starship-engineering-inspiration/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/explore/starship-engineering-inspiration/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/explore/starship-engineering-inspiration/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/explore/starship-engineering-inspiration/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/explore/aws-duke-serverless-data-lake-day/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/explore/aws-duke-serverless-data-lake-day/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/explore/aws-duke-serverless-data-lake-day/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/explore/aws-duke-serverless-data-lake-day/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/explore/aws-duke-serverless-data-lake-day/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/explore/aws-duke-serverless-data-lake-day/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/explore/aws-duke-serverless-data-lake-day/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/explore/aws-duke-serverless-data-lake-day/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/explore/triangle-ai-hackathon-2026/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/explore/triangle-ai-hackathon-2026/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/explore/triangle-ai-hackathon-2026/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/explore/triangle-ai-hackathon-2026/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/explore/triangle-ai-hackathon-2026/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/explore/triangle-ai-hackathon-2026/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/explore/triangle-ai-hackathon-2026/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/explore/triangle-ai-hackathon-2026/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/work/safestart/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/work/safestart/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/work/safestart/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/work/safestart/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/work/safestart/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/work/safestart/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/work/safestart/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/work/safestart/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/work/polyglotdra-secbench/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/work/polyglotdra-secbench/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/work/polyglotdra-secbench/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/work/polyglotdra-secbench/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/work/polyglotdra-secbench/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/work/polyglotdra-secbench/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/work/polyglotdra-secbench/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/work/polyglotdra-secbench/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/work/campusworks/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/work/campusworks/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/work/campusworks/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/work/campusworks/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/work/campusworks/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/work/campusworks/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/work/campusworks/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/work/campusworks/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/work/uparknow/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/work/uparknow/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/work/uparknow/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/work/uparknow/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/work/uparknow/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/work/uparknow/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/work/uparknow/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/work/uparknow/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/work/safestart-data-pipeline/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/work/safestart-data-pipeline/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/work/safestart-data-pipeline/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/work/safestart-data-pipeline/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/work/safestart-data-pipeline/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/work/safestart-data-pipeline/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/work/safestart-data-pipeline/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/work/safestart-data-pipeline/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/publications/reliable-auditable-ehr/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/publications/reliable-auditable-ehr/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/publications/reliable-auditable-ehr/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/publications/reliable-auditable-ehr/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/publications/reliable-auditable-ehr/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/publications/reliable-auditable-ehr/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/publications/reliable-auditable-ehr/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/publications/reliable-auditable-ehr/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/publications/iteration-without-elaboration/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/publications/iteration-without-elaboration/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/publications/iteration-without-elaboration/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/publications/iteration-without-elaboration/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/publications/iteration-without-elaboration/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/publications/iteration-without-elaboration/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/publications/iteration-without-elaboration/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/publications/iteration-without-elaboration/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/publications/prompt-engineering-charts/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/publications/prompt-engineering-charts/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/publications/prompt-engineering-charts/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/publications/prompt-engineering-charts/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/publications/prompt-engineering-charts/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/publications/prompt-engineering-charts/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/publications/prompt-engineering-charts/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/publications/prompt-engineering-charts/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/learning/utah-cs-2420/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/utah-cs-2420/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/utah-cs-2420/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/utah-cs-2420/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/learning/utah-cs-2420/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/utah-cs-2420/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/utah-cs-2420/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/utah-cs-2420/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/learning/utah-writing-critical-thinking/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/utah-writing-critical-thinking/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/utah-writing-critical-thinking/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/utah-writing-critical-thinking/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/learning/utah-writing-critical-thinking/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/utah-writing-critical-thinking/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/utah-writing-critical-thinking/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/utah-writing-critical-thinking/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/learning/utah-cs-5530/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/utah-cs-5530/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/utah-cs-5530/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/utah-cs-5530/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/learning/utah-cs-5530/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/utah-cs-5530/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/utah-cs-5530/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/utah-cs-5530/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/learning/duke-advanced-web-development/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/duke-advanced-web-development/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/duke-advanced-web-development/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/duke-advanced-web-development/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/learning/duke-advanced-web-development/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/duke-advanced-web-development/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/duke-advanced-web-development/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/duke-advanced-web-development/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/learning/duke-ai-product-management/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/duke-ai-product-management/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/duke-ai-product-management/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/duke-ai-product-management/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/learning/duke-ai-product-management/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/duke-ai-product-management/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/duke-ai-product-management/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/duke-ai-product-management/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/learning/utah-cs-4400/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/utah-cs-4400/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/utah-cs-4400/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/utah-cs-4400/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/learning/utah-cs-4400/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/utah-cs-4400/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/utah-cs-4400/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/utah-cs-4400/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/learning/utah-cs-3540/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/utah-cs-3540/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/utah-cs-3540/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/utah-cs-3540/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/learning/utah-cs-3540/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/utah-cs-3540/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/utah-cs-3540/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/utah-cs-3540/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/learning/duke-ids-706/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/duke-ids-706/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/duke-ids-706/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/duke-ids-706/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/learning/duke-ids-706/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/duke-ids-706/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/duke-ids-706/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/duke-ids-706/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/en/learning/duke-systems-with-danyang-zhuo/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/duke-systems-with-danyang-zhuo/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/duke-systems-with-danyang-zhuo/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/duke-systems-with-danyang-zhuo/" />
+</url>
+<url>
+<loc>https://haiweiyu.com/zh/learning/duke-systems-with-danyang-zhuo/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://haiweiyu.com/en/learning/duke-systems-with-danyang-zhuo/" />
+<xhtml:link rel="alternate" hreflang="zh-CN" href="https://haiweiyu.com/zh/learning/duke-systems-with-danyang-zhuo/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://haiweiyu.com/en/learning/duke-systems-with-danyang-zhuo/" />
+</url>
 </urlset>
