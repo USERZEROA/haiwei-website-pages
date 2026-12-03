@@ -1,7 +1,6 @@
-:HL["/_next/static/css/aa5763cea0e1d85f.css","style"]
-:HL["/_next/static/css/630d87bc949ea09d.css","style"]
+:HL["/_next/static/css/a740199388d42280.css","style"]
 :HL["/_next/static/css/bc7d342cfa291ad9.css","style"]
 :HL["/assets/favicon-desk-v3.svg","image"]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":"(entry)","h":48,"c":"$Q2"}]]
-0:{"b":"IFIWuYrkgaTC8XS1RWFvo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ldPuTrzLYR084JTEnG-6C","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
